@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "https://github.com/deadlock-wiki/deadlock-data",
  "heroes": {
   "1": {
@@ -932,7 +932,7 @@
   },
   "2054088113": {
    "en": "Mystical Piano",
-   "pl": "Mistyczne Pianino",
+   "pl": "Mistyczny Fortepian",
    "cost": 9999,
    "slot": "spirit",
    "tier": 5,
