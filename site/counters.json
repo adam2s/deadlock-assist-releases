@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-28",
  "days": 14,
  "heroes": [
   {
@@ -7,89 +7,89 @@
    "name": "Abrams",
    "slug": "abrams",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_sm.webp",
-   "matches": 7835444,
+   "matches": 7332629,
    "items": [
     {
-     "id": 3144988365,
-     "points": 1.0,
-     "matches": 21872
-    },
-    {
      "id": 1797283378,
-     "points": 0.95,
-     "matches": 17287
+     "points": 0.82,
+     "matches": 16659
     },
     {
-     "id": 865958998,
-     "points": 0.71,
-     "matches": 13947
+     "id": 3361811174,
+     "points": 0.78,
+     "matches": 13521
     },
     {
-     "id": 2820116164,
-     "points": 0.69,
-     "matches": 9803
+     "id": 3144988365,
+     "points": 0.78,
+     "matches": 21772
     },
     {
      "id": 3812615317,
-     "points": 0.68,
-     "matches": 40144
+     "points": 0.7,
+     "matches": 37301
     },
     {
-     "id": 690458959,
-     "points": 0.63,
-     "matches": 28664
+     "id": 1976391348,
+     "points": 0.6,
+     "matches": 57736
     },
     {
-     "id": 395944548,
+     "id": 3140772621,
+     "points": 0.58,
+     "matches": 17345
+    },
+    {
+     "id": 805079544,
+     "points": 0.54,
+     "matches": 19746
+    },
+    {
+     "id": 865958998,
      "points": 0.53,
-     "matches": 52654
-    },
-    {
-     "id": 1378931225,
-     "points": 0.5,
-     "matches": 15027
+     "matches": 13120
     }
    ],
    "build": [
     {
      "id": 1342610602,
-     "share": 0.905,
-     "min": 4.2
+     "share": 0.904,
+     "min": 4.3
     },
     {
      "id": 1235347618,
-     "share": 0.616,
-     "min": 8.2
-    },
-    {
-     "id": 26002154,
-     "share": 0.969,
-     "min": 8.5
+     "share": 0.632,
+     "min": 8.1
     },
     {
      "id": 98582110,
-     "share": 0.787,
-     "min": 9.0
+     "share": 0.771,
+     "min": 9.1
     },
     {
      "id": 2971868509,
-     "share": 0.711,
-     "min": 14.5
+     "share": 0.696,
+     "min": 14.6
     },
     {
      "id": 2481177645,
-     "share": 0.824,
-     "min": 16.6
+     "share": 0.82,
+     "min": 16.5
     },
     {
      "id": 3270001687,
-     "share": 0.576,
-     "min": 16.8
+     "share": 0.575,
+     "min": 17.0
     },
     {
      "id": 2163598980,
-     "share": 0.627,
+     "share": 0.625,
      "min": 22.8
+    },
+    {
+     "id": 2717651715,
+     "share": 0.55,
+     "min": 24.4
     }
    ]
   },
@@ -98,89 +98,89 @@
    "name": "Apollo",
    "slug": "apollo",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/fencer_sm.webp",
-   "matches": 3880411,
+   "matches": 3817361,
    "items": [
     {
-     "id": 3884003354,
-     "points": 1.11,
-     "matches": 9156
-    },
-    {
-     "id": 673001892,
-     "points": 1.05,
-     "matches": 4836
-    },
-    {
-     "id": 1770441818,
-     "points": 1.03,
-     "matches": 14568
+     "id": 4022609210,
+     "points": 1.57,
+     "matches": 3235
     },
     {
      "id": 1047818222,
-     "points": 1.01,
-     "matches": 32521
-    },
-    {
-     "id": 1371725689,
-     "points": 0.81,
-     "matches": 7571
-    },
-    {
-     "id": 499683006,
-     "points": 0.78,
-     "matches": 22882
-    },
-    {
-     "id": 1414025773,
-     "points": 0.73,
-     "matches": 26307
+     "points": 1.28,
+     "matches": 31267
     },
     {
      "id": 1282141666,
-     "points": 0.71,
-     "matches": 14504
+     "points": 1.05,
+     "matches": 14578
+    },
+    {
+     "id": 1414025773,
+     "points": 0.94,
+     "matches": 24947
+    },
+    {
+     "id": 3361811174,
+     "points": 0.89,
+     "matches": 7284
+    },
+    {
+     "id": 1770441818,
+     "points": 0.87,
+     "matches": 13794
+    },
+    {
+     "id": 3884003354,
+     "points": 0.85,
+     "matches": 8766
+    },
+    {
+     "id": 673001892,
+     "points": 0.8,
+     "matches": 5320
     }
    ],
    "build": [
     {
      "id": 3970837787,
-     "share": 0.693,
-     "min": 11.7
+     "share": 0.714,
+     "min": 11.6
     },
     {
      "id": 876563814,
-     "share": 0.827,
-     "min": 11.7
+     "share": 0.851,
+     "min": 11.8
     },
     {
      "id": 2603935618,
-     "share": 0.626,
-     "min": 12.9
+     "share": 0.606,
+     "min": 13.0
+    },
+    {
+     "id": 395944548,
+     "share": 0.456,
+     "min": 19.1
     },
     {
      "id": 2519598785,
-     "share": 0.886,
-     "min": 20.7
-    },
-    {
-     "id": 3731635960,
-     "share": 0.446,
-     "min": 21.4
-    },
-    {
-     "id": 2121044373,
-     "share": 0.728,
-     "min": 22.4
+     "share": 0.885,
+     "min": 20.8
     },
     {
      "id": 3261353684,
-     "share": 0.718,
-     "min": 22.5
+     "share": 0.714,
+     "min": 22.3
+    },
+    {
+     "id": 2121044373,
+     "share": 0.671,
+     "min": 22.3
     },
     {
      "id": 1193964439,
-     "share": 0.486,
-     "min": 26.4
+     "share": 0.471,
+     "min": 26.2
     }
    ]
   },
@@ -189,89 +189,89 @@
    "name": "Baba",
    "slug": "baba",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_sm.webp",
-   "matches": 1249906,
+   "matches": 1308204,
    "items": [
     {
+     "id": 915014646,
+     "points": 0.87,
+     "matches": 7885
+    },
+    {
+     "id": 3361811174,
+     "points": 0.86,
+     "matches": 2380
+    },
+    {
+     "id": 3491236900,
+     "points": 0.81,
+     "matches": 4509
+    },
+    {
      "id": 1047818222,
-     "points": 1.08,
-     "matches": 10909
+     "points": 0.79,
+     "matches": 11194
     },
     {
-     "id": 499683006,
-     "points": 0.99,
-     "matches": 7355
-    },
-    {
-     "id": 1955841979,
-     "points": 0.92,
-     "matches": 5059
-    },
-    {
-     "id": 3357231760,
-     "points": 0.85,
-     "matches": 6980
-    },
-    {
-     "id": 1414025773,
-     "points": 0.69,
-     "matches": 8159
+     "id": 1925087134,
+     "points": 0.77,
+     "matches": 4222
     },
     {
      "id": 3331811235,
-     "points": 0.67,
-     "matches": 6082
-    },
-    {
-     "id": 951866250,
-     "points": 0.65,
-     "matches": 4845
+     "points": 0.7,
+     "matches": 6469
     },
     {
      "id": 2152872419,
-     "points": 0.64,
-     "matches": 6804
+     "points": 0.65,
+     "matches": 7275
+    },
+    {
+     "id": 3077079169,
+     "points": 0.58,
+     "matches": 19004
     }
    ],
    "build": [
     {
      "id": 395944548,
-     "share": 0.582,
-     "min": 11.6
+     "share": 0.598,
+     "min": 11.7
     },
     {
      "id": 1644605047,
-     "share": 0.656,
-     "min": 14.0
+     "share": 0.659,
+     "min": 13.8
     },
     {
-     "id": 2947183272,
-     "share": 0.529,
-     "min": 17.4
+     "id": 2603935618,
+     "share": 0.52,
+     "min": 14.6
     },
     {
      "id": 787198704,
-     "share": 0.527,
+     "share": 0.521,
      "min": 18.4
     },
     {
      "id": 3140772621,
-     "share": 0.567,
-     "min": 19.2
+     "share": 0.566,
+     "min": 19.3
     },
     {
      "id": 2717651715,
-     "share": 0.757,
-     "min": 20.8
+     "share": 0.765,
+     "min": 20.7
     },
     {
      "id": 3261353684,
-     "share": 0.525,
-     "min": 24.9
+     "share": 0.523,
+     "min": 25.1
     },
     {
      "id": 1193964439,
-     "share": 0.524,
-     "min": 25.0
+     "share": 0.532,
+     "min": 25.2
     }
    ]
   },
@@ -280,89 +280,89 @@
    "name": "Bebop",
    "slug": "bebop",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bebop_sm.webp",
-   "matches": 10311911,
+   "matches": 9697095,
    "items": [
     {
-     "id": 1254091416,
-     "points": 0.83,
-     "matches": 29773
-    },
-    {
      "id": 630839635,
-     "points": 0.71,
-     "matches": 11695
+     "points": 0.79,
+     "matches": 11370
     },
     {
-     "id": 4053935515,
-     "points": 0.58,
-     "matches": 37889
+     "id": 4022609210,
+     "points": 0.69,
+     "matches": 7575
     },
     {
-     "id": 1102081447,
-     "points": 0.54,
-     "matches": 18683
-    },
-    {
-     "id": 1047818222,
-     "points": 0.52,
-     "matches": 85378
-    },
-    {
-     "id": 1813726886,
-     "points": 0.46,
-     "matches": 76971
-    },
-    {
-     "id": 493591231,
-     "points": 0.44,
-     "matches": 10942
+     "id": 3491236900,
+     "points": 0.64,
+     "matches": 38639
     },
     {
      "id": 1250307611,
+     "points": 0.61,
+     "matches": 35580
+    },
+    {
+     "id": 4053935515,
+     "points": 0.48,
+     "matches": 36580
+    },
+    {
+     "id": 465043967,
+     "points": 0.46,
+     "matches": 70327
+    },
+    {
+     "id": 989206714,
+     "points": 0.44,
+     "matches": 4001
+    },
+    {
+     "id": 339443430,
      "points": 0.43,
-     "matches": 37294
+     "matches": 5853
     }
    ],
    "build": [
     {
+     "id": 1235347618,
+     "share": 0.379,
+     "min": 6.6
+    },
+    {
      "id": 3074274290,
-     "share": 0.411,
+     "share": 0.407,
      "min": 6.6
     },
     {
      "id": 98582110,
-     "share": 0.543,
+     "share": 0.554,
      "min": 7.9
     },
     {
      "id": 4053935515,
-     "share": 0.514,
-     "min": 11.6
+     "share": 0.519,
+     "min": 11.7
     },
     {
      "id": 1813726886,
-     "share": 0.438,
+     "share": 0.43,
      "min": 13.0
     },
     {
      "id": 2447176615,
-     "share": 0.682,
-     "min": 16.0
-    },
-    {
-     "id": 865958998,
-     "share": 0.372,
-     "min": 16.3
+     "share": 0.674,
+     "min": 16.1
     },
     {
      "id": 3190916303,
-     "share": 0.74,
+     "share": 0.731,
      "min": 17.4
     },
     {
      "id": 2163598980,
-     "share": 0.532,
-     "min": 23.3
+     "share": 0.536,
+     "min": 23.2
     }
    ]
   },
@@ -371,89 +371,89 @@
    "name": "Billy",
    "slug": "billy",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/punkgoat_sm.webp",
-   "matches": 5887851,
+   "matches": 5261777,
    "items": [
     {
-     "id": 1427630806,
-     "points": 0.83,
-     "matches": 7283
-    },
-    {
-     "id": 709540378,
-     "points": 0.69,
-     "matches": 35348
+     "id": 805079544,
+     "points": 0.82,
+     "matches": 14484
     },
     {
      "id": 1797283378,
-     "points": 0.69,
-     "matches": 13850
+     "points": 0.75,
+     "matches": 12633
     },
     {
-     "id": 4204808176,
-     "points": 0.63,
-     "matches": 18892
+     "id": 709540378,
+     "points": 0.72,
+     "matches": 33144
+    },
+    {
+     "id": 951866250,
+     "points": 0.72,
+     "matches": 19710
     },
     {
      "id": 2947183272,
-     "points": 0.58,
-     "matches": 12396
+     "points": 0.69,
+     "matches": 11410
     },
     {
-     "id": 1252627263,
-     "points": 0.5,
-     "matches": 22362
+     "id": 3005970438,
+     "points": 0.68,
+     "matches": 56727
     },
     {
-     "id": 2480592370,
-     "points": 0.47,
-     "matches": 27315
+     "id": 2820116164,
+     "points": 0.65,
+     "matches": 6295
     },
     {
-     "id": 2800629741,
-     "points": 0.45,
-     "matches": 5786
+     "id": 1925087134,
+     "points": 0.63,
+     "matches": 17714
     }
    ],
    "build": [
     {
      "id": 98582110,
-     "share": 0.643,
-     "min": 7.5
-    },
-    {
-     "id": 709540378,
-     "share": 0.654,
-     "min": 9.8
+     "share": 0.589,
+     "min": 7.6
     },
     {
      "id": 1235347618,
-     "share": 0.746,
-     "min": 10.0
+     "share": 0.765,
+     "min": 9.6
+    },
+    {
+     "id": 709540378,
+     "share": 0.644,
+     "min": 10.1
     },
     {
      "id": 1252627263,
-     "share": 0.783,
-     "min": 16.2
+     "share": 0.74,
+     "min": 16.6
     },
     {
      "id": 3190916303,
-     "share": 0.88,
-     "min": 17.1
+     "share": 0.878,
+     "min": 17.3
     },
     {
      "id": 2163598980,
-     "share": 0.69,
-     "min": 21.9
+     "share": 0.693,
+     "min": 21.8
     },
     {
      "id": 787198704,
-     "share": 0.641,
+     "share": 0.637,
      "min": 23.2
     },
     {
      "id": 800008313,
-     "share": 0.603,
-     "min": 26.9
+     "share": 0.617,
+     "min": 26.7
     }
    ]
   },
@@ -462,89 +462,89 @@
    "name": "Calico",
    "slug": "calico",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nano_sm.webp",
-   "matches": 5249899,
+   "matches": 4719606,
    "items": [
     {
+     "id": 3144988365,
+     "points": 0.74,
+     "matches": 12837
+    },
+    {
+     "id": 26002154,
+     "points": 0.72,
+     "matches": 27172
+    },
+    {
      "id": 3812615317,
-     "points": 0.82,
-     "matches": 21142
+     "points": 0.72,
+     "matches": 19694
     },
     {
-     "id": 600033864,
-     "points": 0.67,
-     "matches": 8818
-    },
-    {
-     "id": 2221211450,
-     "points": 0.56,
-     "matches": 11682
-    },
-    {
-     "id": 2417568017,
-     "points": 0.54,
-     "matches": 4106
+     "id": 2481177645,
+     "points": 0.69,
+     "matches": 33041
     },
     {
      "id": 3270001687,
-     "points": 0.53,
-     "matches": 49580
+     "points": 0.56,
+     "matches": 45787
     },
     {
-     "id": 3144988365,
-     "points": 0.51,
-     "matches": 13282
+     "id": 1414025773,
+     "points": 0.56,
+     "matches": 29241
     },
     {
-     "id": 1254091416,
-     "points": 0.43,
-     "matches": 12821
+     "id": 2037039379,
+     "points": 0.56,
+     "matches": 6080
     },
     {
-     "id": 343572757,
-     "points": 0.43,
-     "matches": 49766
+     "id": 395944548,
+     "points": 0.49,
+     "matches": 29338
     }
    ],
    "build": [
     {
      "id": 98582110,
-     "share": 0.953,
+     "share": 0.954,
      "min": 5.0
     },
     {
      "id": 3074274290,
-     "share": 0.458,
+     "share": 0.459,
      "min": 8.4
     },
     {
      "id": 2447176615,
-     "share": 0.553,
+     "share": 0.549,
      "min": 13.5
     },
     {
      "id": 3190916303,
-     "share": 0.88,
+     "share": 0.866,
      "min": 13.6
     },
     {
      "id": 2481177645,
-     "share": 0.692,
-     "min": 15.8
+     "share": 0.674,
+     "min": 16.0
     },
     {
      "id": 1252627263,
-     "share": 0.549,
-     "min": 17.8
+     "share": 0.534,
+     "min": 17.9
     },
     {
      "id": 3731635960,
-     "share": 0.441,
+     "share": 0.426,
      "min": 21.0
     },
     {
      "id": 3812615317,
-     "share": 0.779,
-     "min": 22.2
+     "share": 0.768,
+     "min": 22.3
     }
    ]
   },
@@ -553,89 +553,89 @@
    "name": "Celeste",
    "slug": "celeste",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/unicorn_sm.webp",
-   "matches": 4047281,
+   "matches": 3976969,
    "items": [
     {
-     "id": 2081037738,
-     "points": 0.7,
-     "matches": 53834
+     "id": 3294954488,
+     "points": 0.98,
+     "matches": 5557
     },
     {
      "id": 1254091416,
-     "points": 0.68,
-     "matches": 10829
+     "points": 0.75,
+     "matches": 10271
     },
     {
-     "id": 339443430,
-     "points": 0.56,
-     "matches": 2735
+     "id": 630839635,
+     "points": 0.75,
+     "matches": 5816
     },
     {
-     "id": 3028234315,
-     "points": 0.54,
-     "matches": 10449
+     "id": 857669956,
+     "points": 0.71,
+     "matches": 10912
     },
     {
-     "id": 1292979587,
-     "points": 0.52,
-     "matches": 22520
+     "id": 1932939246,
+     "points": 0.58,
+     "matches": 4509
     },
     {
-     "id": 2462046703,
-     "points": 0.5,
-     "matches": 3134
+     "id": 2617435668,
+     "points": 0.55,
+     "matches": 10064
     },
     {
-     "id": 3294954488,
-     "points": 0.47,
-     "matches": 5534
+     "id": 2447176615,
+     "points": 0.49,
+     "matches": 51190
     },
     {
-     "id": 381961617,
-     "points": 0.44,
-     "matches": 12681
+     "id": 3361811174,
+     "points": 0.41,
+     "matches": 7873
     }
    ],
    "build": [
     {
      "id": 112198670,
-     "share": 0.802,
+     "share": 0.799,
      "min": 10.4
     },
     {
      "id": 2064029594,
-     "share": 0.861,
-     "min": 11.6
+     "share": 0.834,
+     "min": 11.9
     },
     {
      "id": 805079544,
-     "share": 0.532,
-     "min": 11.8
+     "share": 0.552,
+     "min": 12.2
     },
     {
      "id": 2603935618,
-     "share": 0.838,
-     "min": 13.0
+     "share": 0.842,
+     "min": 12.8
     },
     {
      "id": 395944548,
-     "share": 0.827,
-     "min": 13.7
+     "share": 0.747,
+     "min": 14.1
     },
     {
      "id": 876563814,
-     "share": 0.61,
-     "min": 18.7
-    },
-    {
-     "id": 1193964439,
-     "share": 0.894,
-     "min": 20.6
+     "share": 0.554,
+     "min": 18.8
     },
     {
      "id": 2121044373,
-     "share": 0.52,
-     "min": 21.0
+     "share": 0.58,
+     "min": 20.6
+    },
+    {
+     "id": 1193964439,
+     "share": 0.881,
+     "min": 21.1
     }
    ]
   },
@@ -644,89 +644,89 @@
    "name": "Deadman Danny",
    "slug": "deadman-danny",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/deadpack_sm.webp",
-   "matches": 2131522,
+   "matches": 1896782,
    "items": [
     {
-     "id": 2533252781,
-     "points": 0.81,
-     "matches": 3830
+     "id": 1102081447,
+     "points": 0.74,
+     "matches": 3655
+    },
+    {
+     "id": 1414025773,
+     "points": 0.63,
+     "matches": 11709
+    },
+    {
+     "id": 499683006,
+     "points": 0.58,
+     "matches": 11552
+    },
+    {
+     "id": 3361811174,
+     "points": 0.47,
+     "matches": 3817
+    },
+    {
+     "id": 1292979587,
+     "points": 0.45,
+     "matches": 10641
+    },
+    {
+     "id": 673001892,
+     "points": 0.45,
+     "matches": 2915
+    },
+    {
+     "id": 3731635960,
+     "points": 0.42,
+     "matches": 23151
     },
     {
      "id": 3140772621,
-     "points": 0.79,
-     "matches": 4271
-    },
-    {
-     "id": 3491236900,
-     "points": 0.74,
-     "matches": 7932
-    },
-    {
-     "id": 2152872419,
-     "points": 0.52,
-     "matches": 11097
-    },
-    {
-     "id": 1047818222,
-     "points": 0.51,
-     "matches": 18273
-    },
-    {
-     "id": 1009965641,
-     "points": 0.47,
-     "matches": 25272
-    },
-    {
-     "id": 1235347618,
-     "points": 0.47,
-     "matches": 44321
-    },
-    {
-     "id": 1925087134,
-     "points": 0.43,
-     "matches": 6567
+     "points": 0.4,
+     "matches": 3948
     }
    ],
    "build": [
     {
      "id": 2064029594,
-     "share": 0.787,
+     "share": 0.785,
      "min": 7.2
     },
     {
      "id": 1644605047,
-     "share": 0.721,
-     "min": 13.9
+     "share": 0.715,
+     "min": 14.0
     },
     {
      "id": 3696726732,
-     "share": 0.591,
+     "share": 0.603,
      "min": 18.4
     },
     {
      "id": 2121044373,
-     "share": 0.868,
-     "min": 18.8
+     "share": 0.864,
+     "min": 18.9
     },
     {
      "id": 3731635960,
-     "share": 0.628,
-     "min": 20.0
+     "share": 0.622,
+     "min": 20.1
     },
     {
      "id": 1193964439,
-     "share": 0.751,
-     "min": 23.4
+     "share": 0.746,
+     "min": 23.3
     },
     {
      "id": 3261353684,
-     "share": 0.583,
-     "min": 24.5
+     "share": 0.576,
+     "min": 24.6
     },
     {
      "id": 2519598785,
-     "share": 0.615,
-     "min": 27.3
+     "share": 0.619,
+     "min": 27.4
     }
    ]
   },
@@ -735,89 +735,89 @@
    "name": "Drifter",
    "slug": "drifter",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_sm.webp",
-   "matches": 9807615,
+   "matches": 9420245,
    "items": [
     {
-     "id": 3144988365,
-     "points": 0.7,
-     "matches": 25912
+     "id": 2956256701,
+     "points": 0.79,
+     "matches": 5179
     },
     {
      "id": 4204808176,
-     "points": 0.68,
-     "matches": 19469
+     "points": 0.77,
+     "matches": 18442
     },
     {
-     "id": 3140772621,
-     "points": 0.55,
-     "matches": 25245
-    },
-    {
-     "id": 1427630806,
-     "points": 0.51,
-     "matches": 13237
-    },
-    {
-     "id": 2956256701,
-     "points": 0.5,
-     "matches": 5805
+     "id": 3144988365,
+     "points": 0.67,
+     "matches": 26794
     },
     {
      "id": 1378931225,
-     "points": 0.5,
-     "matches": 18728
-    },
-    {
-     "id": 865846625,
-     "points": 0.49,
-     "matches": 24233
+     "points": 0.65,
+     "matches": 17800
     },
     {
      "id": 677738769,
-     "points": 0.48,
-     "matches": 36759
+     "points": 0.59,
+     "matches": 35334
+    },
+    {
+     "id": 2922054143,
+     "points": 0.55,
+     "matches": 23588
+    },
+    {
+     "id": 619484391,
+     "points": 0.52,
+     "matches": 5920
+    },
+    {
+     "id": 805079544,
+     "points": 0.44,
+     "matches": 27229
     }
    ],
    "build": [
     {
      "id": 98582110,
-     "share": 0.925,
-     "min": 5.8
+     "share": 0.923,
+     "min": 5.9
     },
     {
      "id": 1235347618,
-     "share": 0.486,
-     "min": 8.5
+     "share": 0.527,
+     "min": 8.3
     },
     {
      "id": 2971868509,
-     "share": 0.527,
-     "min": 13.2
+     "share": 0.543,
+     "min": 13.1
     },
     {
      "id": 26002154,
-     "share": 0.461,
-     "min": 14.1
-    },
-    {
-     "id": 3190916303,
-     "share": 0.692,
+     "share": 0.462,
      "min": 14.2
     },
     {
+     "id": 3190916303,
+     "share": 0.682,
+     "min": 14.3
+    },
+    {
      "id": 3585132399,
-     "share": 0.479,
+     "share": 0.497,
      "min": 16.5
     },
     {
-     "id": 2095565695,
-     "share": 0.429,
-     "min": 20.4
+     "id": 2481177645,
+     "share": 0.574,
+     "min": 20.6
     },
     {
-     "id": 2481177645,
-     "share": 0.565,
-     "min": 20.6
+     "id": 2095565695,
+     "share": 0.43,
+     "min": 20.7
     }
    ]
   },
@@ -826,59 +826,59 @@
    "name": "Dynamo",
    "slug": "dynamo",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_sm.webp",
-   "matches": 5895729,
+   "matches": 5654428,
    "items": [
     {
-     "id": 1797283378,
-     "points": 0.82,
-     "matches": 12891
+     "id": 4022609210,
+     "points": 1.1,
+     "matches": 4536
     },
     {
-     "id": 2533252781,
-     "points": 0.71,
-     "matches": 9719
+     "id": 3644184391,
+     "points": 0.94,
+     "matches": 2902
     },
     {
-     "id": 3696726732,
-     "points": 0.69,
-     "matches": 48899
-    },
-    {
-     "id": 2081037738,
-     "points": 0.66,
-     "matches": 83181
-    },
-    {
-     "id": 3028234315,
-     "points": 0.63,
-     "matches": 14164
-    },
-    {
-     "id": 1102081447,
-     "points": 0.62,
-     "matches": 12436
+     "id": 1378931225,
+     "points": 0.92,
+     "matches": 9433
     },
     {
      "id": 395944548,
-     "points": 0.61,
-     "matches": 36942
+     "points": 0.85,
+     "matches": 35158
     },
     {
-     "id": 2037039379,
-     "points": 0.6,
-     "matches": 7289
+     "id": 1254091416,
+     "points": 0.82,
+     "matches": 18097
+    },
+    {
+     "id": 2081037738,
+     "points": 0.74,
+     "matches": 80589
+    },
+    {
+     "id": 1797283378,
+     "points": 0.69,
+     "matches": 12917
+    },
+    {
+     "id": 2533252781,
+     "points": 0.61,
+     "matches": 8573
     }
    ],
    "build": [
     {
      "id": 3074274290,
-     "share": 0.52,
+     "share": 0.516,
      "min": 7.6
     },
     {
      "id": 1150006784,
-     "share": 0.458,
-     "min": 9.8
+     "share": 0.444,
+     "min": 9.7
     },
     {
      "id": 787198704,
@@ -887,28 +887,28 @@
     },
     {
      "id": 3270001687,
-     "share": 0.684,
-     "min": 18.0
+     "share": 0.679,
+     "min": 18.1
     },
     {
      "id": 3261353684,
-     "share": 0.647,
+     "share": 0.642,
      "min": 23.6
     },
     {
      "id": 1193964439,
-     "share": 0.666,
+     "share": 0.673,
      "min": 24.4
     },
     {
      "id": 2717651715,
-     "share": 0.578,
-     "min": 25.0
+     "share": 0.591,
+     "min": 24.9
     },
     {
      "id": 677738769,
-     "share": 0.616,
-     "min": 26.5
+     "share": 0.614,
+     "min": 26.4
     }
    ]
   },
@@ -917,89 +917,89 @@
    "name": "Graves",
    "slug": "graves",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_sm.webp",
-   "matches": 5450539,
+   "matches": 5148977,
    "items": [
     {
-     "id": 3294954488,
-     "points": 0.85,
-     "matches": 7902
-    },
-    {
      "id": 3491236900,
-     "points": 0.74,
-     "matches": 23975
+     "points": 1.06,
+     "matches": 22812
     },
     {
-     "id": 1152158042,
-     "points": 0.68,
-     "matches": 9607
+     "id": 619484391,
+     "points": 0.86,
+     "matches": 3333
     },
     {
-     "id": 857669956,
-     "points": 0.62,
-     "matches": 16558
+     "id": 1150006784,
+     "points": 0.76,
+     "matches": 30438
+    },
+    {
+     "id": 600033864,
+     "points": 0.64,
+     "matches": 8019
     },
     {
      "id": 2533252781,
      "points": 0.62,
-     "matches": 9778
+     "matches": 8531
     },
     {
-     "id": 3403085434,
-     "points": 0.61,
-     "matches": 33960
+     "id": 857669956,
+     "points": 0.59,
+     "matches": 15338
     },
     {
-     "id": 865958998,
-     "points": 0.54,
-     "matches": 9039
+     "id": 1378931225,
+     "points": 0.51,
+     "matches": 7525
     },
     {
-     "id": 3361811174,
-     "points": 0.53,
-     "matches": 11180
+     "id": 2407033488,
+     "points": 0.49,
+     "matches": 7333
     }
    ],
    "build": [
     {
      "id": 395867183,
-     "share": 0.547,
-     "min": 9.2
+     "share": 0.476,
+     "min": 9.1
     },
     {
      "id": 811521119,
-     "share": 0.77,
-     "min": 10.2
+     "share": 0.764,
+     "min": 10.4
     },
     {
      "id": 805079544,
-     "share": 0.457,
-     "min": 13.8
+     "share": 0.437,
+     "min": 14.2
     },
     {
      "id": 7409189,
-     "share": 0.773,
+     "share": 0.755,
      "min": 14.5
     },
     {
      "id": 3970837787,
-     "share": 0.536,
-     "min": 16.5
+     "share": 0.529,
+     "min": 16.4
     },
     {
      "id": 3696726732,
-     "share": 0.871,
+     "share": 0.864,
      "min": 18.9
     },
     {
      "id": 334300056,
-     "share": 0.796,
-     "min": 19.6
+     "share": 0.786,
+     "min": 19.7
     },
     {
      "id": 3005970438,
-     "share": 0.528,
-     "min": 26.8
+     "share": 0.525,
+     "min": 26.7
     }
    ]
   },
@@ -1008,84 +1008,84 @@
    "name": "Grey Talon",
    "slug": "grey-talon",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/archer_sm.webp",
-   "matches": 4066248,
+   "matches": 3755657,
    "items": [
     {
-     "id": 1798666702,
-     "points": 1.01,
-     "matches": 7639
-    },
-    {
-     "id": 2922054143,
-     "points": 0.97,
-     "matches": 8318
-    },
-    {
-     "id": 2108215830,
-     "points": 0.88,
-     "matches": 7292
-    },
-    {
-     "id": 2142980412,
-     "points": 0.86,
-     "matches": 2406
-    },
-    {
-     "id": 3977876567,
-     "points": 0.72,
-     "matches": 10414
-    },
-    {
-     "id": 2956256701,
-     "points": 0.7,
-     "matches": 2387
-    },
-    {
-     "id": 1152158042,
-     "points": 0.68,
-     "matches": 6760
-    },
-    {
      "id": 710436191,
-     "points": 0.66,
-     "matches": 15681
+     "points": 0.79,
+     "matches": 14304
+    },
+    {
+     "id": 1798666702,
+     "points": 0.77,
+     "matches": 6968
+    },
+    {
+     "id": 1292979587,
+     "points": 0.6,
+     "matches": 21771
+    },
+    {
+     "id": 1371725689,
+     "points": 0.56,
+     "matches": 8597
+    },
+    {
+     "id": 3361075077,
+     "points": 0.55,
+     "matches": 2149
+    },
+    {
+     "id": 395867183,
+     "points": 0.55,
+     "matches": 17532
+    },
+    {
+     "id": 3919289022,
+     "points": 0.53,
+     "matches": 16938
+    },
+    {
+     "id": 630839635,
+     "points": 0.5,
+     "matches": 5849
     }
    ],
    "build": [
     {
      "id": 3970837787,
-     "share": 0.617,
-     "min": 11.2
+     "share": 0.619,
+     "min": 11.3
     },
     {
      "id": 2152872419,
-     "share": 0.538,
-     "min": 14.3
+     "share": 0.521,
+     "min": 14.0
     },
     {
      "id": 787198704,
-     "share": 0.899,
-     "min": 18.4
+     "share": 0.904,
+     "min": 18.3
     },
     {
      "id": 1763073141,
-     "share": 0.635,
-     "min": 18.6
-    },
-    {
-     "id": 334300056,
-     "share": 0.753,
-     "min": 19.0
+     "share": 0.623,
+     "min": 18.8
     },
     {
      "id": 2121044373,
-     "share": 0.889,
-     "min": 19.1
+     "share": 0.89,
+     "min": 19.2
+    },
+    {
+     "id": 334300056,
+     "share": 0.745,
+     "min": 19.2
     },
     {
      "id": 3261353684,
-     "share": 0.636,
-     "min": 24.4
+     "share": 0.628,
+     "min": 24.3
     },
     {
      "id": 2519598785,
@@ -1099,89 +1099,89 @@
    "name": "Haze",
    "slug": "haze",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_sm.webp",
-   "matches": 10850890,
+   "matches": 10339045,
    "items": [
     {
      "id": 1378931225,
-     "points": 2.6,
-     "matches": 43417
+     "points": 2.0,
+     "matches": 40255
     },
     {
      "id": 1371725689,
-     "points": 1.3,
-     "matches": 18631
+     "points": 0.94,
+     "matches": 17396
     },
     {
-     "id": 2417568017,
-     "points": 0.84,
-     "matches": 10080
+     "id": 339443430,
+     "points": 0.88,
+     "matches": 5975
+    },
+    {
+     "id": 4075861416,
+     "points": 0.76,
+     "matches": 27776
+    },
+    {
+     "id": 1144549437,
+     "points": 0.72,
+     "matches": 42490
     },
     {
      "id": 800008313,
-     "points": 0.83,
-     "matches": 31466
+     "points": 0.71,
+     "matches": 30280
     },
     {
      "id": 2481177645,
-     "points": 0.8,
-     "matches": 76191
+     "points": 0.67,
+     "matches": 72969
     },
     {
-     "id": 2407781327,
-     "points": 0.79,
-     "matches": 7490
-    },
-    {
-     "id": 3791587546,
-     "points": 0.77,
-     "matches": 36005
-    },
-    {
-     "id": 3361075077,
-     "points": 0.72,
-     "matches": 9434
+     "id": 2142980412,
+     "points": 0.65,
+     "matches": 5315
     }
    ],
    "build": [
     {
      "id": 381961617,
-     "share": 0.706,
-     "min": 6.6
+     "share": 0.695,
+     "min": 6.7
     },
     {
      "id": 4104549924,
-     "share": 0.966,
-     "min": 8.1
+     "share": 0.967,
+     "min": 8.2
     },
     {
      "id": 1235347618,
-     "share": 0.551,
-     "min": 9.0
-    },
-    {
-     "id": 3585132399,
-     "share": 0.518,
-     "min": 15.6
-    },
-    {
-     "id": 1292979587,
-     "share": 0.824,
-     "min": 16.2
+     "share": 0.561,
+     "min": 8.7
     },
     {
      "id": 2971868509,
-     "share": 0.684,
+     "share": 0.709,
+     "min": 16.0
+    },
+    {
+     "id": 1292979587,
+     "share": 0.835,
+     "min": 16.1
+    },
+    {
+     "id": 3585132399,
+     "share": 0.522,
      "min": 16.3
     },
     {
      "id": 2739107182,
-     "share": 0.838,
-     "min": 19.2
+     "share": 0.848,
+     "min": 19.3
     },
     {
      "id": 2480592370,
-     "share": 0.505,
-     "min": 23.2
+     "share": 0.484,
+     "min": 23.3
     }
    ]
   },
@@ -1190,54 +1190,54 @@
    "name": "Holliday",
    "slug": "holliday",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/astro_sm.webp",
-   "matches": 5184140,
+   "matches": 4837304,
    "items": [
     {
-     "id": 1763073141,
-     "points": 0.73,
-     "matches": 19091
-    },
-    {
-     "id": 4204808176,
-     "points": 0.69,
-     "matches": 8179
-    },
-    {
-     "id": 1047818222,
-     "points": 0.65,
-     "matches": 43370
-    },
-    {
-     "id": 339443430,
-     "points": 0.63,
-     "matches": 3338
-    },
-    {
-     "id": 3361075077,
-     "points": 0.59,
-     "matches": 3029
-    },
-    {
      "id": 1797283378,
-     "points": 0.58,
-     "matches": 10268
+     "points": 0.9,
+     "matches": 9969
     },
     {
-     "id": 395867183,
-     "points": 0.55,
-     "matches": 27865
+     "id": 1763073141,
+     "points": 0.83,
+     "matches": 18064
     },
     {
-     "id": 2061878743,
-     "points": 0.55,
-     "matches": 8916
+     "id": 3644184391,
+     "points": 0.72,
+     "matches": 2483
+    },
+    {
+     "id": 4022609210,
+     "points": 0.69,
+     "matches": 3442
+    },
+    {
+     "id": 1102081447,
+     "points": 0.63,
+     "matches": 8968
+    },
+    {
+     "id": 1798666702,
+     "points": 0.62,
+     "matches": 7800
+    },
+    {
+     "id": 951866250,
+     "points": 0.48,
+     "matches": 21032
+    },
+    {
+     "id": 2010028405,
+     "points": 0.46,
+     "matches": 31175
     }
    ],
    "build": [
     {
      "id": 1235347618,
-     "share": 0.43,
-     "min": 6.7
+     "share": 0.434,
+     "min": 6.8
     },
     {
      "id": 787198704,
@@ -1246,33 +1246,33 @@
     },
     {
      "id": 1763073141,
-     "share": 0.862,
+     "share": 0.864,
      "min": 13.0
     },
     {
      "id": 4104549924,
-     "share": 0.456,
-     "min": 17.2
-    },
-    {
-     "id": 2152872419,
-     "share": 0.431,
-     "min": 18.8
+     "share": 0.443,
+     "min": 16.9
     },
     {
      "id": 334300056,
-     "share": 0.69,
-     "min": 19.7
-    },
-    {
-     "id": 3731635960,
-     "share": 0.48,
+     "share": 0.696,
      "min": 20.0
     },
     {
+     "id": 3731635960,
+     "share": 0.476,
+     "min": 20.2
+    },
+    {
      "id": 2121044373,
-     "share": 0.448,
-     "min": 22.6
+     "share": 0.452,
+     "min": 22.7
+    },
+    {
+     "id": 2717651715,
+     "share": 0.428,
+     "min": 24.7
     }
    ]
   },
@@ -1281,89 +1281,89 @@
    "name": "Infernus",
    "slug": "infernus",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/inferno_sm.webp",
-   "matches": 7427380,
+   "matches": 7209782,
    "items": [
     {
      "id": 2226497419,
-     "points": 0.91,
-     "matches": 31134
-    },
-    {
-     "id": 2061878743,
-     "points": 0.74,
-     "matches": 13813
-    },
-    {
-     "id": 800008313,
-     "points": 0.67,
-     "matches": 23116
-    },
-    {
-     "id": 1371725689,
-     "points": 0.57,
-     "matches": 14263
-    },
-    {
-     "id": 2800629741,
-     "points": 0.52,
-     "matches": 6514
-    },
-    {
-     "id": 2481177645,
-     "points": 0.51,
-     "matches": 52874
+     "points": 0.88,
+     "matches": 28833
     },
     {
      "id": 3491236900,
-     "points": 0.5,
-     "matches": 41393
+     "points": 0.81,
+     "matches": 39852
+    },
+    {
+     "id": 673001892,
+     "points": 0.66,
+     "matches": 10151
+    },
+    {
+     "id": 393974127,
+     "points": 0.65,
+     "matches": 18701
+    },
+    {
+     "id": 2061878743,
+     "points": 0.65,
+     "matches": 13474
+    },
+    {
+     "id": 3791587546,
+     "points": 0.58,
+     "matches": 24122
+    },
+    {
+     "id": 2037039379,
+     "points": 0.54,
+     "matches": 10011
     },
     {
      "id": 2951612397,
-     "points": 0.49,
-     "matches": 65120
+     "points": 0.53,
+     "matches": 61867
     }
    ],
    "build": [
     {
      "id": 7409189,
-     "share": 0.963,
-     "min": 6.7
+     "share": 0.965,
+     "min": 6.9
     },
     {
      "id": 4104549924,
-     "share": 0.751,
-     "min": 10.2
+     "share": 0.752,
+     "min": 10.5
     },
     {
      "id": 2603935618,
-     "share": 0.557,
+     "share": 0.54,
      "min": 10.9
     },
     {
      "id": 2356412290,
-     "share": 0.836,
+     "share": 0.843,
      "min": 12.6
     },
     {
      "id": 3696726732,
-     "share": 0.806,
+     "share": 0.812,
      "min": 18.3
     },
     {
      "id": 2717651715,
-     "share": 0.833,
-     "min": 20.6
+     "share": 0.815,
+     "min": 20.7
     },
     {
      "id": 3005970438,
-     "share": 0.714,
+     "share": 0.712,
      "min": 25.4
     },
     {
      "id": 2226497419,
-     "share": 0.439,
-     "min": 27.5
+     "share": 0.431,
+     "min": 27.6
     }
    ]
   },
@@ -1372,89 +1372,89 @@
    "name": "Ivy",
    "slug": "ivy",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_sm.webp",
-   "matches": 4495672,
+   "matches": 4178307,
    "items": [
     {
-     "id": 1254091416,
-     "points": 0.91,
-     "matches": 13802
+     "id": 673001892,
+     "points": 0.84,
+     "matches": 5741
     },
     {
-     "id": 2037039379,
-     "points": 0.83,
-     "matches": 5505
+     "id": 619484391,
+     "points": 0.77,
+     "matches": 2846
     },
     {
      "id": 1378931225,
-     "points": 0.66,
-     "matches": 8100
+     "points": 0.75,
+     "matches": 7412
     },
     {
-     "id": 2407033488,
-     "points": 0.64,
-     "matches": 5605
+     "id": 1710079648,
+     "points": 0.67,
+     "matches": 9269
     },
     {
-     "id": 2617435668,
-     "points": 0.54,
-     "matches": 11829
+     "id": 2037039379,
+     "points": 0.65,
+     "matches": 5129
     },
     {
-     "id": 493591231,
-     "points": 0.48,
-     "matches": 4252
+     "id": 1414319208,
+     "points": 0.61,
+     "matches": 18098
     },
     {
-     "id": 2108215830,
-     "points": 0.47,
-     "matches": 8849
+     "id": 2463960640,
+     "points": 0.59,
+     "matches": 4183
     },
     {
-     "id": 3270001687,
-     "points": 0.47,
-     "matches": 42812
+     "id": 1250307611,
+     "points": 0.59,
+     "matches": 18437
     }
    ],
    "build": [
     {
-     "id": 1009965641,
-     "share": 0.332,
-     "min": 3.6
-    },
-    {
      "id": 2356412290,
-     "share": 0.709,
-     "min": 6.8
-    },
-    {
-     "id": 381961617,
-     "share": 0.42,
-     "min": 15.1
+     "share": 0.71,
+     "min": 6.7
     },
     {
      "id": 2603935618,
-     "share": 0.435,
-     "min": 15.1
+     "share": 0.411,
+     "min": 15.2
     },
     {
-     "id": 710436191,
-     "share": 0.446,
-     "min": 17.4
+     "id": 381961617,
+     "share": 0.424,
+     "min": 15.6
     },
     {
      "id": 2971868509,
-     "share": 0.317,
-     "min": 17.6
+     "share": 0.346,
+     "min": 17.1
+    },
+    {
+     "id": 710436191,
+     "share": 0.441,
+     "min": 18.2
     },
     {
      "id": 7409189,
-     "share": 0.35,
-     "min": 19.2
+     "share": 0.345,
+     "min": 19.1
+    },
+    {
+     "id": 787198704,
+     "share": 0.317,
+     "min": 21.8
     },
     {
      "id": 1193964439,
-     "share": 0.435,
-     "min": 24.1
+     "share": 0.434,
+     "min": 23.9
     }
    ]
   },
@@ -1463,89 +1463,89 @@
    "name": "Kelvin",
    "slug": "kelvin",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_sm.webp",
-   "matches": 2016234,
+   "matches": 1717787,
    "items": [
     {
+     "id": 365620721,
+     "points": 0.84,
+     "matches": 2165
+    },
+    {
      "id": 710436191,
-     "points": 1.17,
-     "matches": 7245
+     "points": 0.84,
+     "matches": 6034
     },
     {
-     "id": 2480592370,
-     "points": 0.95,
-     "matches": 9541
+     "id": 3357231760,
+     "points": 0.68,
+     "matches": 8338
     },
     {
-     "id": 3812615317,
-     "points": 0.78,
-     "matches": 9368
-    },
-    {
-     "id": 1292979587,
-     "points": 0.78,
-     "matches": 10996
-    },
-    {
-     "id": 811521119,
-     "points": 0.72,
-     "matches": 11016
-    },
-    {
-     "id": 3144988365,
-     "points": 0.71,
-     "matches": 4966
+     "id": 1252627263,
+     "points": 0.67,
+     "matches": 7922
     },
     {
      "id": 3862866912,
-     "points": 0.64,
-     "matches": 30993
+     "points": 0.65,
+     "matches": 28645
     },
     {
-     "id": 3919289022,
+     "id": 3005970438,
      "points": 0.61,
-     "matches": 9082
+     "matches": 18078
+    },
+    {
+     "id": 3696726732,
+     "points": 0.56,
+     "matches": 14392
+    },
+    {
+     "id": 465043967,
+     "points": 0.54,
+     "matches": 15116
     }
    ],
    "build": [
     {
      "id": 3074274290,
-     "share": 0.482,
-     "min": 8.3
+     "share": 0.47,
+     "min": 8.2
     },
     {
      "id": 3970837787,
-     "share": 0.589,
+     "share": 0.577,
      "min": 10.2
     },
     {
      "id": 2603935618,
-     "share": 0.667,
-     "min": 15.4
+     "share": 0.65,
+     "min": 15.5
     },
     {
      "id": 2566692615,
-     "share": 0.457,
-     "min": 16.3
+     "share": 0.462,
+     "min": 16.4
     },
     {
      "id": 787198704,
      "share": 0.837,
-     "min": 17.2
+     "min": 17.1
     },
     {
      "id": 3261353684,
-     "share": 0.664,
+     "share": 0.662,
      "min": 23.6
     },
     {
      "id": 1193964439,
-     "share": 0.571,
-     "min": 25.9
+     "share": 0.58,
+     "min": 25.7
     },
     {
      "id": 2519598785,
-     "share": 0.531,
-     "min": 27.6
+     "share": 0.513,
+     "min": 27.7
     }
    ]
   },
@@ -1554,89 +1554,89 @@
    "name": "Lady Geist",
    "slug": "lady-geist",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_sm.webp",
-   "matches": 4936560,
+   "matches": 4729490,
    "items": [
     {
-     "id": 1955841979,
-     "points": 1.07,
-     "matches": 30110
+     "id": 673001892,
+     "points": 1.03,
+     "matches": 7036
     },
     {
-     "id": 1047818222,
-     "points": 0.94,
-     "matches": 47047
+     "id": 1955841979,
+     "points": 1.01,
+     "matches": 28023
     },
     {
      "id": 3884003354,
-     "points": 0.86,
-     "matches": 11910
+     "points": 1.0,
+     "matches": 11010
     },
     {
-     "id": 2037039379,
-     "points": 0.82,
-     "matches": 7557
+     "id": 1047818222,
+     "points": 0.83,
+     "matches": 44375
     },
     {
-     "id": 381961617,
-     "points": 0.59,
-     "matches": 15871
+     "id": 1409190604,
+     "points": 0.78,
+     "matches": 4287
     },
     {
      "id": 2059712766,
-     "points": 0.59,
-     "matches": 2256
-    },
-    {
-     "id": 619484391,
-     "points": 0.56,
-     "matches": 4129
+     "points": 0.75,
+     "matches": 2042
     },
     {
      "id": 2163598980,
-     "points": 0.54,
-     "matches": 85822
+     "points": 0.72,
+     "matches": 80756
+    },
+    {
+     "id": 2407781327,
+     "points": 0.71,
+     "matches": 3707
     }
    ],
    "build": [
     {
      "id": 3970837787,
-     "share": 0.655,
+     "share": 0.651,
      "min": 11.1
     },
     {
      "id": 876563814,
-     "share": 0.908,
-     "min": 13.1
+     "share": 0.892,
+     "min": 13.3
     },
     {
      "id": 2603935618,
-     "share": 0.692,
+     "share": 0.689,
      "min": 14.1
     },
     {
      "id": 2121044373,
-     "share": 0.883,
-     "min": 17.7
+     "share": 0.869,
+     "min": 17.9
     },
     {
      "id": 3577481646,
-     "share": 0.755,
-     "min": 21.0
+     "share": 0.757,
+     "min": 21.1
     },
     {
      "id": 3270001687,
-     "share": 0.57,
-     "min": 21.7
+     "share": 0.573,
+     "min": 21.9
     },
     {
      "id": 3261353684,
-     "share": 0.559,
-     "min": 24.8
+     "share": 0.524,
+     "min": 25.0
     },
     {
      "id": 1193964439,
-     "share": 0.567,
-     "min": 26.0
+     "share": 0.586,
+     "min": 25.9
     }
    ]
   },
@@ -1645,89 +1645,89 @@
    "name": "Lash",
    "slug": "lash",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/lash_sm.webp",
-   "matches": 10562618,
+   "matches": 9988109,
    "items": [
     {
+     "id": 4022609210,
+     "points": 2.11,
+     "matches": 7673
+    },
+    {
      "id": 677738769,
-     "points": 2.5,
-     "matches": 28650
-    },
-    {
-     "id": 493591231,
-     "points": 1.09,
-     "matches": 11854
-    },
-    {
-     "id": 915014646,
-     "points": 0.92,
-     "matches": 66484
-    },
-    {
-     "id": 1047818222,
-     "points": 0.9,
-     "matches": 90699
+     "points": 2.06,
+     "matches": 27448
     },
     {
      "id": 2407781327,
-     "points": 0.8,
-     "matches": 8309
-    },
-    {
-     "id": 1955841979,
-     "points": 0.77,
-     "matches": 46389
+     "points": 0.86,
+     "matches": 7500
     },
     {
      "id": 1102081447,
-     "points": 0.76,
-     "matches": 19708
+     "points": 0.85,
+     "matches": 18363
     },
     {
-     "id": 1254091416,
-     "points": 0.69,
-     "matches": 36705
+     "id": 915014646,
+     "points": 0.83,
+     "matches": 63346
+    },
+    {
+     "id": 1047818222,
+     "points": 0.83,
+     "matches": 83890
+    },
+    {
+     "id": 1955841979,
+     "points": 0.79,
+     "matches": 43093
+    },
+    {
+     "id": 493591231,
+     "points": 0.75,
+     "matches": 11054
     }
    ],
    "build": [
     {
      "id": 84321454,
-     "share": 0.819,
-     "min": 5.9
+     "share": 0.827,
+     "min": 5.8
     },
     {
      "id": 3776945997,
-     "share": 0.985,
+     "share": 0.986,
      "min": 8.3
     },
     {
      "id": 2603935618,
-     "share": 0.431,
-     "min": 13.3
+     "share": 0.43,
+     "min": 13.2
     },
     {
      "id": 4053935515,
-     "share": 0.576,
-     "min": 13.8
+     "share": 0.572,
+     "min": 13.6
     },
     {
      "id": 334300056,
-     "share": 0.752,
-     "min": 18.3
+     "share": 0.704,
+     "min": 18.4
     },
     {
      "id": 2121044373,
-     "share": 0.896,
-     "min": 20.2
+     "share": 0.887,
+     "min": 20.4
     },
     {
      "id": 1193964439,
-     "share": 0.625,
-     "min": 24.1
+     "share": 0.626,
+     "min": 24.0
     },
     {
      "id": 677738769,
-     "share": 0.401,
-     "min": 31.3
+     "share": 0.398,
+     "min": 31.2
     }
    ]
   },
@@ -1736,88 +1736,88 @@
    "name": "McGinnis",
    "slug": "mcginnis",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_sm.webp",
-   "matches": 2924151,
+   "matches": 2798634,
    "items": [
     {
-     "id": 3140772621,
-     "points": 1.36,
-     "matches": 6387
-    },
-    {
-     "id": 2462046703,
-     "points": 0.97,
-     "matches": 2395
-    },
-    {
-     "id": 1797283378,
-     "points": 0.79,
-     "matches": 6615
-    },
-    {
      "id": 3491236900,
-     "points": 0.73,
-     "matches": 13050
+     "points": 1.04,
+     "matches": 12878
+    },
+    {
+     "id": 3294954488,
+     "points": 1.02,
+     "matches": 3997
+    },
+    {
+     "id": 493591231,
+     "points": 0.83,
+     "matches": 2971
+    },
+    {
+     "id": 4022609210,
+     "points": 0.8,
+     "matches": 2587
     },
     {
      "id": 2037039379,
-     "points": 0.67,
-     "matches": 4399
+     "points": 0.78,
+     "matches": 4137
     },
     {
-     "id": 3977876567,
-     "points": 0.63,
-     "matches": 7448
+     "id": 2095565695,
+     "points": 0.77,
+     "matches": 12721
     },
     {
-     "id": 3884003354,
-     "points": 0.62,
-     "matches": 6832
+     "id": 1414319208,
+     "points": 0.76,
+     "matches": 12318
     },
     {
-     "id": 1282141666,
-     "points": 0.61,
-     "matches": 11598
+     "id": 709540378,
+     "points": 0.73,
+     "matches": 18885
     }
    ],
    "build": [
     {
      "id": 2407033488,
-     "share": 0.612,
-     "min": 4.7
+     "share": 0.584,
+     "min": 4.8
     },
     {
      "id": 1102081447,
-     "share": 0.559,
-     "min": 14.7
+     "share": 0.568,
+     "min": 14.6
     },
     {
      "id": 2603935618,
-     "share": 0.544,
-     "min": 15.2
+     "share": 0.553,
+     "min": 15.1
     },
     {
      "id": 2108215830,
-     "share": 0.54,
-     "min": 15.8
+     "share": 0.524,
+     "min": 16.0
     },
     {
      "id": 787198704,
-     "share": 0.649,
-     "min": 19.3
+     "share": 0.684,
+     "min": 19.0
     },
     {
      "id": 3005970438,
-     "share": 0.641,
+     "share": 0.655,
      "min": 24.0
     },
     {
      "id": 3261353684,
-     "share": 0.49,
+     "share": 0.499,
      "min": 25.0
     },
     {
      "id": 1193964439,
-     "share": 0.496,
+     "share": 0.509,
      "min": 25.4
     }
    ]
@@ -1827,88 +1827,88 @@
    "name": "Mina",
    "slug": "mina",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_sm.webp",
-   "matches": 6250298,
+   "matches": 5776381,
    "items": [
     {
-     "id": 710436191,
-     "points": 1.01,
-     "matches": 24612
-    },
-    {
-     "id": 3977876567,
-     "points": 0.89,
-     "matches": 15866
+     "id": 84321454,
+     "points": 0.84,
+     "matches": 57236
     },
     {
      "id": 334300056,
-     "points": 0.78,
-     "matches": 50729
-    },
-    {
-     "id": 1797283378,
-     "points": 0.76,
-     "matches": 13579
-    },
-    {
-     "id": 84321454,
-     "points": 0.75,
-     "matches": 60754
-    },
-    {
-     "id": 630839635,
-     "points": 0.68,
-     "matches": 9147
+     "points": 0.79,
+     "matches": 45899
     },
     {
      "id": 2519598785,
-     "points": 0.67,
-     "matches": 86091
+     "points": 0.68,
+     "matches": 78091
     },
     {
      "id": 1144549437,
-     "points": 0.61,
-     "matches": 17441
+     "points": 0.67,
+     "matches": 15540
+    },
+    {
+     "id": 1797283378,
+     "points": 0.65,
+     "matches": 13050
+    },
+    {
+     "id": 2956256701,
+     "points": 0.63,
+     "matches": 2909
+    },
+    {
+     "id": 3977876567,
+     "points": 0.6,
+     "matches": 15086
+    },
+    {
+     "id": 710436191,
+     "points": 0.59,
+     "matches": 22335
     }
    ],
    "build": [
     {
      "id": 84321454,
-     "share": 0.991,
+     "share": 0.989,
      "min": 6.5
     },
     {
      "id": 334300056,
-     "share": 0.964,
-     "min": 14.9
+     "share": 0.961,
+     "min": 15.0
     },
     {
      "id": 3731635960,
-     "share": 0.858,
-     "min": 15.8
+     "share": 0.854,
+     "min": 16.0
     },
     {
      "id": 2121044373,
-     "share": 0.971,
+     "share": 0.97,
      "min": 17.4
     },
     {
      "id": 4075861416,
-     "share": 0.603,
+     "share": 0.6,
      "min": 23.3
     },
     {
      "id": 2519598785,
-     "share": 0.825,
-     "min": 24.3
+     "share": 0.823,
+     "min": 24.4
     },
     {
      "id": 343572757,
-     "share": 0.721,
-     "min": 26.1
+     "share": 0.716,
+     "min": 26.2
     },
     {
      "id": 1193964439,
-     "share": 0.484,
+     "share": 0.475,
      "min": 28.3
     }
    ]
@@ -1918,88 +1918,88 @@
    "name": "Mirage",
    "slug": "mirage",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_sm.webp",
-   "matches": 1930544,
+   "matches": 1875524,
    "items": [
     {
      "id": 2480592370,
-     "points": 0.96,
-     "matches": 8907
+     "points": 0.89,
+     "matches": 8600
     },
     {
-     "id": 600033864,
-     "points": 0.91,
-     "matches": 3109
+     "id": 1152158042,
+     "points": 0.82,
+     "matches": 3118
     },
     {
-     "id": 1371725689,
-     "points": 0.8,
-     "matches": 3766
+     "id": 1804594021,
+     "points": 0.69,
+     "matches": 2308
     },
     {
-     "id": 3074274290,
-     "points": 0.56,
-     "matches": 17615
+     "id": 3647584222,
+     "points": 0.63,
+     "matches": 3318
     },
     {
-     "id": 3812615317,
-     "points": 0.52,
-     "matches": 9402
+     "id": 1710079648,
+     "points": 0.61,
+     "matches": 4167
     },
     {
-     "id": 630839635,
-     "points": 0.45,
-     "matches": 2616
+     "id": 2947183272,
+     "points": 0.6,
+     "matches": 3912
     },
     {
-     "id": 1932939246,
-     "points": 0.45,
-     "matches": 2168
+     "id": 1925087134,
+     "points": 0.6,
+     "matches": 5708
     },
     {
-     "id": 1414319208,
-     "points": 0.44,
-     "matches": 8073
+     "id": 1662311306,
+     "points": 0.58,
+     "matches": 3524
     }
    ],
    "build": [
     {
      "id": 1439347412,
-     "share": 0.92,
-     "min": 1.8
+     "share": 0.919,
+     "min": 1.7
     },
     {
      "id": 2603935618,
-     "share": 0.757,
-     "min": 9.7
+     "share": 0.744,
+     "min": 9.6
     },
     {
      "id": 2356412290,
-     "share": 0.809,
+     "share": 0.799,
      "min": 15.7
     },
     {
      "id": 3731635960,
-     "share": 0.651,
-     "min": 16.9
+     "share": 0.639,
+     "min": 17.1
     },
     {
      "id": 3696726732,
-     "share": 0.898,
-     "min": 18.1
+     "share": 0.888,
+     "min": 18.2
     },
     {
      "id": 2480592370,
-     "share": 0.848,
-     "min": 23.2
+     "share": 0.837,
+     "min": 23.3
     },
     {
      "id": 3261353684,
-     "share": 0.673,
+     "share": 0.656,
      "min": 25.0
     },
     {
      "id": 3005970438,
-     "share": 0.665,
+     "share": 0.658,
      "min": 26.5
     }
    ]
@@ -2009,47 +2009,47 @@
    "name": "Mo & Krill",
    "slug": "mo-and-krill",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/digger_sm.webp",
-   "matches": 3146564,
+   "matches": 3032022,
    "items": [
     {
-     "id": 1955841979,
-     "points": 0.77,
-     "matches": 12469
-    },
-    {
-     "id": 690458959,
-     "points": 0.73,
-     "matches": 11417
-    },
-    {
-     "id": 3791587546,
-     "points": 0.63,
-     "matches": 10062
-    },
-    {
      "id": 1804594021,
-     "points": 0.6,
-     "matches": 4304
+     "points": 0.84,
+     "matches": 3925
+    },
+    {
+     "id": 393974127,
+     "points": 0.81,
+     "matches": 8079
     },
     {
      "id": 1813726886,
-     "points": 0.58,
-     "matches": 28025
+     "points": 0.62,
+     "matches": 26308
     },
     {
-     "id": 4053935515,
-     "points": 0.49,
-     "matches": 17481
+     "id": 2480592370,
+     "points": 0.6,
+     "matches": 13330
     },
     {
-     "id": 1409190604,
-     "points": 0.48,
-     "matches": 2051
+     "id": 3791587546,
+     "points": 0.57,
+     "matches": 10393
     },
     {
      "id": 857669956,
-     "points": 0.46,
-     "matches": 9646
+     "points": 0.54,
+     "matches": 8956
+    },
+    {
+     "id": 3005970438,
+     "points": 0.53,
+     "matches": 31118
+    },
+    {
+     "id": 3144988365,
+     "points": 0.51,
+     "matches": 7936
     }
    ],
    "build": [
@@ -2060,38 +2060,38 @@
     },
     {
      "id": 3074274290,
-     "share": 0.622,
+     "share": 0.62,
      "min": 8.2
     },
     {
      "id": 1976391348,
-     "share": 0.685,
-     "min": 10.5
+     "share": 0.676,
+     "min": 10.6
     },
     {
      "id": 395944548,
-     "share": 0.9,
-     "min": 13.1
+     "share": 0.897,
+     "min": 13.2
     },
     {
      "id": 2603935618,
-     "share": 0.629,
-     "min": 14.0
+     "share": 0.6,
+     "min": 14.1
     },
     {
      "id": 3270001687,
-     "share": 0.567,
-     "min": 17.5
+     "share": 0.578,
+     "min": 17.6
     },
     {
      "id": 3261353684,
-     "share": 0.676,
+     "share": 0.661,
      "min": 23.3
     },
     {
      "id": 2717651715,
-     "share": 0.582,
-     "min": 23.4
+     "share": 0.59,
+     "min": 23.3
     }
    ]
   },
@@ -2100,89 +2100,89 @@
    "name": "Nurse Harrow",
    "slug": "nurse-harrow",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nurse_sm.webp",
-   "matches": 3449008,
+   "matches": 3315876,
    "items": [
     {
+     "id": 3791587546,
+     "points": 0.65,
+     "matches": 10468
+    },
+    {
+     "id": 2533252781,
+     "points": 0.64,
+     "matches": 4899
+    },
+    {
      "id": 865846625,
-     "points": 0.72,
-     "matches": 7683
+     "points": 0.63,
+     "matches": 7259
     },
     {
-     "id": 1254091416,
-     "points": 0.68,
-     "matches": 12137
-    },
-    {
-     "id": 690458959,
-     "points": 0.67,
-     "matches": 12417
+     "id": 865958998,
+     "points": 0.49,
+     "matches": 5698
     },
     {
      "id": 1414025773,
-     "points": 0.64,
-     "matches": 20299
+     "points": 0.48,
+     "matches": 18918
     },
     {
-     "id": 3144988365,
-     "points": 0.62,
-     "matches": 9122
+     "id": 2226497419,
+     "points": 0.46,
+     "matches": 13720
     },
     {
      "id": 395867183,
-     "points": 0.61,
-     "matches": 18238
+     "points": 0.46,
+     "matches": 16812
     },
     {
-     "id": 2221211450,
-     "points": 0.58,
-     "matches": 7359
-    },
-    {
-     "id": 3647584222,
-     "points": 0.56,
-     "matches": 5595
+     "id": 2417568017,
+     "points": 0.45,
+     "matches": 3022
     }
    ],
    "build": [
     {
      "id": 754480263,
-     "share": 0.53,
-     "min": 6.4
+     "share": 0.541,
+     "min": 6.3
     },
     {
      "id": 2356412290,
-     "share": 0.923,
-     "min": 7.9
+     "share": 0.925,
+     "min": 7.8
     },
     {
      "id": 3977876567,
-     "share": 0.622,
-     "min": 8.5
+     "share": 0.635,
+     "min": 8.4
     },
     {
      "id": 1150006784,
-     "share": 0.648,
-     "min": 11.9
+     "share": 0.626,
+     "min": 12.2
     },
     {
      "id": 2566692615,
-     "share": 0.665,
+     "share": 0.675,
      "min": 13.1
     },
     {
-     "id": 3696726732,
-     "share": 0.41,
-     "min": 15.8
+     "id": 3776945997,
+     "share": 0.418,
+     "min": 13.5
     },
     {
      "id": 7409189,
-     "share": 0.443,
-     "min": 19.1
+     "share": 0.448,
+     "min": 19.0
     },
     {
      "id": 2717651715,
-     "share": 0.586,
-     "min": 23.3
+     "share": 0.585,
+     "min": 23.2
     }
    ]
   },
@@ -2191,89 +2191,89 @@
    "name": "Paige",
    "slug": "paige",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_sm.webp",
-   "matches": 7066042,
+   "matches": 6696405,
    "items": [
     {
+     "id": 1113837674,
+     "points": 0.84,
+     "matches": 23371
+    },
+    {
+     "id": 2462046703,
+     "points": 0.78,
+     "matches": 5923
+    },
+    {
+     "id": 1427630806,
+     "points": 0.76,
+     "matches": 10994
+    },
+    {
      "id": 2956256701,
-     "points": 0.85,
-     "matches": 4943
+     "points": 0.69,
+     "matches": 4202
+    },
+    {
+     "id": 4204808176,
+     "points": 0.66,
+     "matches": 11413
     },
     {
      "id": 1798666702,
-     "points": 0.77,
-     "matches": 11766
+     "points": 0.64,
+     "matches": 11145
     },
     {
      "id": 2800629741,
-     "points": 0.69,
-     "matches": 6774
-    },
-    {
-     "id": 600033864,
      "points": 0.6,
-     "matches": 12006
+     "matches": 6837
     },
     {
      "id": 381961617,
-     "points": 0.51,
-     "matches": 22576
-    },
-    {
-     "id": 2971868509,
-     "points": 0.51,
-     "matches": 77164
-    },
-    {
-     "id": 1113837674,
-     "points": 0.51,
-     "matches": 24438
-    },
-    {
-     "id": 865958998,
-     "points": 0.51,
-     "matches": 11682
+     "points": 0.6,
+     "matches": 20958
     }
    ],
    "build": [
     {
      "id": 2064029594,
-     "share": 0.723,
+     "share": 0.721,
      "min": 4.7
     },
     {
      "id": 3074274290,
-     "share": 0.55,
+     "share": 0.539,
      "min": 8.3
     },
     {
      "id": 1254091416,
-     "share": 0.496,
-     "min": 16.7
+     "share": 0.481,
+     "min": 16.8
     },
     {
      "id": 7409189,
-     "share": 0.455,
-     "min": 19.0
+     "share": 0.467,
+     "min": 18.8
     },
     {
      "id": 787198704,
-     "share": 0.495,
-     "min": 21.8
+     "share": 0.506,
+     "min": 21.6
     },
     {
      "id": 1193964439,
-     "share": 0.701,
-     "min": 24.4
+     "share": 0.705,
+     "min": 24.3
     },
     {
      "id": 2717651715,
-     "share": 0.501,
-     "min": 25.5
+     "share": 0.502,
+     "min": 25.4
     },
     {
      "id": 1662311306,
-     "share": 0.471,
-     "min": 25.8
+     "share": 0.457,
+     "min": 26.0
     }
    ]
   },
@@ -2282,89 +2282,89 @@
    "name": "Paradox",
    "slug": "paradox",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_sm.webp",
-   "matches": 6976941,
+   "matches": 6726599,
    "items": [
     {
      "id": 630839635,
-     "points": 1.09,
-     "matches": 8648
+     "points": 0.79,
+     "matches": 8344
     },
     {
-     "id": 3577481646,
-     "points": 0.83,
-     "matches": 28261
-    },
-    {
-     "id": 1102081447,
-     "points": 0.74,
-     "matches": 12987
-    },
-    {
-     "id": 3361075077,
-     "points": 0.68,
-     "matches": 4076
-    },
-    {
-     "id": 1797283378,
-     "points": 0.56,
-     "matches": 14100
+     "id": 1150006784,
+     "points": 0.59,
+     "matches": 40678
     },
     {
      "id": 2678489038,
-     "points": 0.5,
-     "matches": 13596
+     "points": 0.52,
+     "matches": 12223
+    },
+    {
+     "id": 3577481646,
+     "points": 0.51,
+     "matches": 27761
     },
     {
      "id": 2566692615,
-     "points": 0.47,
-     "matches": 35355
+     "points": 0.51,
+     "matches": 32895
     },
     {
-     "id": 876563814,
-     "points": 0.47,
-     "matches": 93956
+     "id": 1371725689,
+     "points": 0.51,
+     "matches": 12984
+    },
+    {
+     "id": 2108215830,
+     "points": 0.42,
+     "matches": 13204
+    },
+    {
+     "id": 2533252781,
+     "points": 0.42,
+     "matches": 10762
     }
    ],
    "build": [
     {
      "id": 3862866912,
-     "share": 0.718,
+     "share": 0.731,
      "min": 1.4
     },
     {
-     "id": 2064029594,
-     "share": 0.597,
-     "min": 7.3
+     "id": 1235347618,
+     "share": 0.734,
+     "min": 7.2
     },
     {
-     "id": 1235347618,
-     "share": 0.72,
+     "id": 2064029594,
+     "share": 0.582,
      "min": 7.5
     },
     {
      "id": 2152872419,
-     "share": 0.747,
-     "min": 11.4
+     "share": 0.736,
+     "min": 11.6
     },
     {
      "id": 690458959,
-     "share": 0.713,
-     "min": 19.0
+     "share": 0.699,
+     "min": 19.4
     },
     {
      "id": 2678489038,
-     "share": 0.585,
-     "min": 20.3
+     "share": 0.596,
+     "min": 20.0
     },
     {
      "id": 2121044373,
-     "share": 0.807,
-     "min": 20.7
+     "share": 0.797,
+     "min": 20.8
     },
     {
      "id": 3261353684,
-     "share": 0.538,
-     "min": 26.8
+     "share": 0.552,
+     "min": 26.6
     }
    ]
   },
@@ -2373,88 +2373,88 @@
    "name": "Pocket",
    "slug": "pocket",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_sm.webp",
-   "matches": 5034803,
+   "matches": 4636524,
    "items": [
     {
-     "id": 1152158042,
-     "points": 1.06,
-     "matches": 9041
+     "id": 709540378,
+     "points": 1.39,
+     "matches": 27517
     },
     {
      "id": 600033864,
-     "points": 1.01,
-     "matches": 2642
+     "points": 1.12,
+     "matches": 2363
     },
     {
-     "id": 709540378,
-     "points": 0.96,
-     "matches": 28863
+     "id": 1152158042,
+     "points": 0.84,
+     "matches": 7898
     },
     {
-     "id": 343572757,
-     "points": 0.79,
-     "matches": 46484
+     "id": 1009965641,
+     "points": 0.82,
+     "matches": 48139
     },
     {
-     "id": 3919289022,
-     "points": 0.77,
-     "matches": 23266
+     "id": 1797283378,
+     "points": 0.72,
+     "matches": 10705
     },
     {
-     "id": 2800629741,
+     "id": 2462046703,
+     "points": 0.67,
+     "matches": 3618
+    },
+    {
+     "id": 1976391348,
+     "points": 0.67,
+     "matches": 30947
+    },
+    {
+     "id": 3005970438,
      "points": 0.64,
-     "matches": 4591
-    },
-    {
-     "id": 989206714,
-     "points": 0.63,
-     "matches": 2340
-    },
-    {
-     "id": 710436191,
-     "points": 0.6,
-     "matches": 19022
+     "matches": 49838
     }
    ],
    "build": [
     {
      "id": 709540378,
-     "share": 0.778,
-     "min": 9.6
+     "share": 0.796,
+     "min": 9.8
     },
     {
      "id": 4104549924,
-     "share": 0.676,
+     "share": 0.714,
      "min": 11.4
     },
     {
      "id": 600033864,
-     "share": 0.825,
+     "share": 0.832,
      "min": 17.3
     },
     {
      "id": 2121044373,
-     "share": 0.951,
+     "share": 0.954,
      "min": 18.4
     },
     {
      "id": 3261353684,
      "share": 0.897,
-     "min": 20.3
+     "min": 20.1
     },
     {
      "id": 343572757,
-     "share": 0.781,
-     "min": 24.8
+     "share": 0.791,
+     "min": 24.7
     },
     {
      "id": 2717651715,
-     "share": 0.767,
-     "min": 24.9
+     "share": 0.753,
+     "min": 25.2
     },
     {
      "id": 1193964439,
-     "share": 0.684,
+     "share": 0.681,
      "min": 27.3
     }
    ]
@@ -2464,89 +2464,89 @@
    "name": "Rat King",
    "slug": "rat-king",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_sm.webp",
-   "matches": 3105925,
+   "matches": 3053987,
    "items": [
     {
+     "id": 2533252781,
+     "points": 0.8,
+     "matches": 5259
+    },
+    {
+     "id": 2061878743,
+     "points": 0.66,
+     "matches": 5589
+    },
+    {
      "id": 3647584222,
-     "points": 0.78,
-     "matches": 4926
-    },
-    {
-     "id": 1113837674,
-     "points": 0.73,
-     "matches": 9768
-    },
-    {
-     "id": 2947183272,
-     "points": 0.65,
-     "matches": 6964
-    },
-    {
-     "id": 1378931225,
-     "points": 0.63,
-     "matches": 6641
-    },
-    {
-     "id": 1250307611,
      "points": 0.61,
-     "matches": 14671
+     "matches": 5517
     },
     {
-     "id": 1150006784,
-     "points": 0.6,
-     "matches": 19074
+     "id": 865958998,
+     "points": 0.55,
+     "matches": 5066
     },
     {
-     "id": 2971868509,
-     "points": 0.58,
-     "matches": 33305
+     "id": 2566692615,
+     "points": 0.53,
+     "matches": 16017
     },
     {
-     "id": 677738769,
-     "points": 0.57,
-     "matches": 12249
+     "id": 865846625,
+     "points": 0.51,
+     "matches": 7666
+    },
+    {
+     "id": 1292979587,
+     "points": 0.47,
+     "matches": 16337
+    },
+    {
+     "id": 4022609210,
+     "points": 0.46,
+     "matches": 2423
     }
    ],
    "build": [
     {
      "id": 2064029594,
-     "share": 0.724,
-     "min": 7.5
+     "share": 0.713,
+     "min": 7.6
     },
     {
-     "id": 4104549924,
-     "share": 0.484,
-     "min": 10.9
+     "id": 1235347618,
+     "share": 0.486,
+     "min": 9.8
     },
     {
      "id": 3585132399,
-     "share": 0.865,
+     "share": 0.87,
      "min": 14.0
     },
     {
      "id": 3403085434,
-     "share": 0.476,
-     "min": 15.3
+     "share": 0.47,
+     "min": 15.2
     },
     {
      "id": 3294954488,
-     "share": 0.628,
-     "min": 19.0
+     "share": 0.6,
+     "min": 19.1
     },
     {
      "id": 1414319208,
-     "share": 0.636,
-     "min": 22.3
+     "share": 0.599,
+     "min": 22.5
     },
     {
      "id": 2163598980,
-     "share": 0.5,
+     "share": 0.498,
      "min": 23.3
     },
     {
      "id": 3261353684,
-     "share": 0.478,
-     "min": 24.7
+     "share": 0.487,
+     "min": 24.5
     }
    ]
   },
@@ -2555,89 +2555,89 @@
    "name": "Rem",
    "slug": "rem",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_sm.webp",
-   "matches": 3992296,
+   "matches": 4107656,
    "items": [
     {
      "id": 2566692615,
-     "points": 0.85,
-     "matches": 17882
+     "points": 0.86,
+     "matches": 17687
     },
     {
-     "id": 2407781327,
-     "points": 0.79,
-     "matches": 2819
+     "id": 3005970438,
+     "points": 0.84,
+     "matches": 43291
+    },
+    {
+     "id": 1925087134,
+     "points": 0.68,
+     "matches": 13094
+    },
+    {
+     "id": 2947183272,
+     "points": 0.65,
+     "matches": 8885
+    },
+    {
+     "id": 1797283378,
+     "points": 0.64,
+     "matches": 8614
+    },
+    {
+     "id": 1427630806,
+     "points": 0.58,
+     "matches": 4363
+    },
+    {
+     "id": 2095565695,
+     "points": 0.57,
+     "matches": 18471
     },
     {
      "id": 1662311306,
-     "points": 0.69,
-     "matches": 6345
-    },
-    {
-     "id": 2829638276,
-     "points": 0.68,
-     "matches": 33639
-    },
-    {
-     "id": 3977876567,
-     "points": 0.66,
-     "matches": 10159
-    },
-    {
-     "id": 1055679805,
-     "points": 0.61,
-     "matches": 10904
-    },
-    {
-     "id": 1150006784,
-     "points": 0.6,
-     "matches": 24410
-    },
-    {
-     "id": 3919289022,
-     "points": 0.59,
-     "matches": 17389
+     "points": 0.56,
+     "matches": 6462
     }
    ],
    "build": [
     {
      "id": 2064029594,
-     "share": 0.437,
-     "min": 5.0
+     "share": 0.465,
+     "min": 4.9
     },
     {
      "id": 3074274290,
-     "share": 0.465,
+     "share": 0.434,
      "min": 8.2
     },
     {
      "id": 2566692615,
-     "share": 0.798,
+     "share": 0.75,
      "min": 13.4
     },
     {
      "id": 7409189,
-     "share": 0.683,
-     "min": 15.5
+     "share": 0.65,
+     "min": 15.4
     },
     {
      "id": 787198704,
-     "share": 0.473,
+     "share": 0.456,
      "min": 18.7
     },
     {
      "id": 3261353684,
-     "share": 0.472,
-     "min": 24.1
+     "share": 0.438,
+     "min": 23.9
     },
     {
      "id": 1193964439,
-     "share": 0.419,
-     "min": 24.3
+     "share": 0.395,
+     "min": 24.2
     },
     {
      "id": 1662311306,
-     "share": 0.442,
-     "min": 24.5
+     "share": 0.394,
+     "min": 24.7
     }
    ]
   },
@@ -2646,74 +2646,74 @@
    "name": "Seven",
    "slug": "seven",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_sm.webp",
-   "matches": 8336675,
+   "matches": 8037592,
    "items": [
     {
-     "id": 673001892,
-     "points": 1.13,
-     "matches": 13927
-    },
-    {
      "id": 2037039379,
-     "points": 0.95,
-     "matches": 12861
+     "points": 0.96,
+     "matches": 12511
     },
     {
-     "id": 915014646,
-     "points": 0.87,
-     "matches": 55702
+     "id": 4022609210,
+     "points": 0.78,
+     "matches": 6200
     },
     {
-     "id": 3361811174,
-     "points": 0.82,
-     "matches": 17239
-    },
-    {
-     "id": 2947183272,
-     "points": 0.79,
-     "matches": 16414
+     "id": 673001892,
+     "points": 0.75,
+     "matches": 14926
     },
     {
      "id": 4104549924,
-     "points": 0.77,
-     "matches": 131790
+     "points": 0.7,
+     "matches": 126909
     },
     {
-     "id": 3884003354,
-     "points": 0.7,
-     "matches": 21661
+     "id": 668299740,
+     "points": 0.62,
+     "matches": 123854
+    },
+    {
+     "id": 915014646,
+     "points": 0.6,
+     "matches": 54257
+    },
+    {
+     "id": 1292979587,
+     "points": 0.59,
+     "matches": 50004
     },
     {
      "id": 1770441818,
-     "points": 0.65,
-     "matches": 34435
+     "points": 0.58,
+     "matches": 32285
     }
    ],
    "build": [
     {
      "id": 1235347618,
-     "share": 0.529,
+     "share": 0.533,
      "min": 5.8
     },
     {
      "id": 709540378,
-     "share": 0.833,
-     "min": 9.4
+     "share": 0.85,
+     "min": 9.6
     },
     {
      "id": 3970837787,
-     "share": 0.607,
-     "min": 9.7
+     "share": 0.578,
+     "min": 9.9
     },
     {
      "id": 1150006784,
-     "share": 0.718,
-     "min": 10.2
+     "share": 0.723,
+     "min": 10.4
     },
     {
      "id": 2603935618,
-     "share": 0.718,
-     "min": 14.2
+     "share": 0.699,
+     "min": 14.0
     },
     {
      "id": 3005970438,
@@ -2722,13 +2722,13 @@
     },
     {
      "id": 2717651715,
-     "share": 0.534,
-     "min": 21.5
+     "share": 0.528,
+     "min": 21.4
     },
     {
      "id": 3357231760,
-     "share": 0.529,
-     "min": 27.5
+     "share": 0.534,
+     "min": 27.4
     }
    ]
   },
@@ -2737,88 +2737,88 @@
    "name": "Shiv",
    "slug": "shiv",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_sm.webp",
-   "matches": 10393369,
+   "matches": 10064003,
    "items": [
     {
-     "id": 381961617,
-     "points": 0.79,
-     "matches": 27807
+     "id": 4022609210,
+     "points": 1.05,
+     "matches": 7313
+    },
+    {
+     "id": 3644184391,
+     "points": 0.93,
+     "matches": 5251
     },
     {
      "id": 2947183272,
-     "points": 0.62,
-     "matches": 15097
+     "points": 0.91,
+     "matches": 15441
     },
     {
-     "id": 1409190604,
-     "points": 0.58,
-     "matches": 7081
+     "id": 2407033488,
+     "points": 0.53,
+     "matches": 12887
     },
     {
-     "id": 1955841979,
-     "points": 0.55,
-     "matches": 42683
+     "id": 381961617,
+     "points": 0.48,
+     "matches": 26341
     },
     {
-     "id": 1047818222,
-     "points": 0.5,
-     "matches": 87000
+     "id": 1932939246,
+     "points": 0.46,
+     "matches": 11902
     },
     {
-     "id": 989206714,
-     "points": 0.45,
-     "matches": 4856
-    },
-    {
-     "id": 1113837674,
-     "points": 0.45,
-     "matches": 35989
+     "id": 1152158042,
+     "points": 0.46,
+     "matches": 14888
     },
     {
      "id": 3331811235,
-     "points": 0.44,
-     "matches": 48733
+     "points": 0.42,
+     "matches": 47188
     }
    ],
    "build": [
     {
      "id": 1342610602,
-     "share": 0.599,
-     "min": 4.4
+     "share": 0.614,
+     "min": 4.5
     },
     {
      "id": 1235347618,
-     "share": 0.601,
-     "min": 7.3
+     "share": 0.621,
+     "min": 7.1
     },
     {
      "id": 3970837787,
-     "share": 0.48,
-     "min": 11.2
+     "share": 0.503,
+     "min": 11.1
     },
     {
      "id": 2603935618,
-     "share": 0.866,
-     "min": 11.8
+     "share": 0.844,
+     "min": 11.9
     },
     {
      "id": 3144988365,
-     "share": 0.637,
-     "min": 13.5
+     "share": 0.668,
+     "min": 13.8
     },
     {
      "id": 876563814,
-     "share": 0.443,
-     "min": 15.4
+     "share": 0.456,
+     "min": 15.3
     },
     {
      "id": 3731635960,
-     "share": 0.654,
-     "min": 19.2
+     "share": 0.645,
+     "min": 19.5
     },
     {
      "id": 2163598980,
-     "share": 0.465,
+     "share": 0.444,
      "min": 24.9
     }
    ]
@@ -2828,89 +2828,89 @@
    "name": "Silver",
    "slug": "silver",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_sm.webp",
-   "matches": 5204827,
+   "matches": 5081876,
    "items": [
     {
      "id": 1378931225,
-     "points": 1.9,
-     "matches": 11822
+     "points": 1.84,
+     "matches": 11338
     },
     {
      "id": 2061878743,
-     "points": 1.01,
-     "matches": 13708
+     "points": 1.04,
+     "matches": 13247
     },
     {
-     "id": 3140772621,
-     "points": 0.8,
-     "matches": 14146
-    },
-    {
-     "id": 1219329868,
-     "points": 0.7,
-     "matches": 3297
+     "id": 3491236900,
+     "points": 0.93,
+     "matches": 23687
     },
     {
      "id": 3028234315,
-     "points": 0.65,
-     "matches": 11795
+     "points": 0.91,
+     "matches": 11386
     },
     {
-     "id": 2947183272,
-     "points": 0.65,
-     "matches": 10344
+     "id": 2820116164,
+     "points": 0.73,
+     "matches": 5766
     },
     {
-     "id": 112198670,
-     "points": 0.63,
-     "matches": 27640
+     "id": 1219329868,
+     "points": 0.68,
+     "matches": 2987
     },
     {
-     "id": 365620721,
-     "points": 0.63,
-     "matches": 5914
+     "id": 3140772621,
+     "points": 0.61,
+     "matches": 13905
+    },
+    {
+     "id": 805079544,
+     "points": 0.57,
+     "matches": 14780
     }
    ],
    "build": [
     {
      "id": 98582110,
-     "share": 0.948,
+     "share": 0.952,
      "min": 6.3
     },
     {
      "id": 1235347618,
-     "share": 0.723,
-     "min": 9.3
+     "share": 0.781,
+     "min": 9.2
     },
     {
      "id": 2481177645,
      "share": 0.849,
-     "min": 16.0
+     "min": 15.6
     },
     {
      "id": 3270001687,
-     "share": 0.598,
-     "min": 18.4
+     "share": 0.616,
+     "min": 18.5
     },
     {
      "id": 3791587546,
-     "share": 0.613,
-     "min": 19.9
-    },
-    {
-     "id": 2095565695,
-     "share": 0.517,
+     "share": 0.643,
      "min": 20.5
     },
     {
-     "id": 2163598980,
-     "share": 0.555,
-     "min": 23.7
+     "id": 2095565695,
+     "share": 0.539,
+     "min": 21.2
     },
     {
      "id": 1414319208,
-     "share": 0.626,
-     "min": 24.2
+     "share": 0.674,
+     "min": 23.6
+    },
+    {
+     "id": 2163598980,
+     "share": 0.525,
+     "min": 24.0
     }
    ]
   },
@@ -2919,89 +2919,89 @@
    "name": "Sinclair",
    "slug": "sinclair",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_sm.webp",
-   "matches": 2307758,
+   "matches": 2152422,
    "items": [
     {
-     "id": 2480592370,
-     "points": 0.99,
-     "matches": 10389
-    },
-    {
-     "id": 1763073141,
-     "points": 0.87,
-     "matches": 11544
-    },
-    {
-     "id": 381961617,
-     "points": 0.8,
-     "matches": 6812
-    },
-    {
      "id": 3585132399,
+     "points": 1.07,
+     "matches": 19137
+    },
+    {
+     "id": 2678489038,
+     "points": 0.99,
+     "matches": 6186
+    },
+    {
+     "id": 690458959,
+     "points": 0.79,
+     "matches": 7292
+    },
+    {
+     "id": 3577481646,
      "points": 0.76,
-     "matches": 20691
+     "matches": 10730
     },
     {
-     "id": 4104549924,
-     "points": 0.74,
-     "matches": 32252
-    },
-    {
-     "id": 26002154,
-     "points": 0.68,
-     "matches": 13308
-    },
-    {
-     "id": 1396247347,
-     "points": 0.67,
-     "matches": 6294
+     "id": 3633614685,
+     "points": 0.72,
+     "matches": 22068
     },
     {
      "id": 2800629741,
+     "points": 0.68,
+     "matches": 2050
+    },
+    {
+     "id": 381961617,
+     "points": 0.66,
+     "matches": 6296
+    },
+    {
+     "id": 2407033488,
      "points": 0.64,
-     "matches": 2028
+     "matches": 2469
     }
    ],
    "build": [
     {
      "id": 787198704,
-     "share": 0.815,
-     "min": 10.1
+     "share": 0.81,
+     "min": 10.3
     },
     {
      "id": 3970837787,
-     "share": 0.637,
-     "min": 12.2
+     "share": 0.644,
+     "min": 12.4
     },
     {
      "id": 2121044373,
-     "share": 0.409,
-     "min": 20.5
+     "share": 0.418,
+     "min": 21.2
     },
     {
      "id": 2519598785,
-     "share": 0.548,
-     "min": 22.7
+     "share": 0.585,
+     "min": 22.6
     },
     {
      "id": 1193964439,
-     "share": 0.715,
-     "min": 23.1
+     "share": 0.692,
+     "min": 23.3
     },
     {
      "id": 2717651715,
-     "share": 0.564,
+     "share": 0.547,
      "min": 25.1
     },
     {
      "id": 3261353684,
-     "share": 0.483,
+     "share": 0.455,
      "min": 26.1
     },
     {
      "id": 343572757,
-     "share": 0.333,
-     "min": 28.5
+     "share": 0.337,
+     "min": 28.6
     }
    ]
   },
@@ -3010,89 +3010,89 @@
    "name": "Solomon",
    "slug": "solomon",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_sm.webp",
-   "matches": 1676407,
+   "matches": 1513351,
    "items": [
     {
-     "id": 1770441818,
-     "points": 1.18,
-     "matches": 6245
-    },
-    {
-     "id": 1955841979,
-     "points": 0.94,
-     "matches": 8869
-    },
-    {
-     "id": 1047818222,
+     "id": 499683006,
      "points": 0.83,
-     "matches": 15466
+     "matches": 9104
+    },
+    {
+     "id": 1113837674,
+     "points": 0.77,
+     "matches": 6121
+    },
+    {
+     "id": 2163598980,
+     "points": 0.77,
+     "matches": 26811
+    },
+    {
+     "id": 1770441818,
+     "points": 0.7,
+     "matches": 5500
     },
     {
      "id": 1371725689,
      "points": 0.64,
-     "matches": 3339
+     "matches": 2869
     },
     {
-     "id": 381961617,
-     "points": 0.62,
-     "matches": 5329
+     "id": 1427630806,
+     "points": 0.51,
+     "matches": 2101
     },
     {
-     "id": 2163598980,
-     "points": 0.59,
-     "matches": 29978
+     "id": 1254091416,
+     "points": 0.51,
+     "matches": 3739
     },
     {
-     "id": 2037039379,
-     "points": 0.59,
-     "matches": 2443
-    },
-    {
-     "id": 1055679805,
-     "points": 0.57,
-     "matches": 4711
+     "id": 1644605047,
+     "points": 0.5,
+     "matches": 9090
     }
    ],
    "build": [
     {
      "id": 3970837787,
-     "share": 0.539,
-     "min": 11.7
+     "share": 0.564,
+     "min": 11.8
+    },
+    {
+     "id": 2603935618,
+     "share": 0.404,
+     "min": 14.3
     },
     {
      "id": 3261353684,
-     "share": 0.912,
-     "min": 18.5
-    },
-    {
-     "id": 1193964439,
-     "share": 0.886,
-     "min": 18.6
-    },
-    {
-     "id": 2121044373,
-     "share": 0.808,
+     "share": 0.905,
      "min": 18.7
     },
     {
-     "id": 2081037738,
-     "share": 0.547,
-     "min": 20.1
+     "id": 1193964439,
+     "share": 0.884,
+     "min": 18.8
     },
     {
-     "id": 1102081447,
-     "share": 0.396,
+     "id": 2121044373,
+     "share": 0.805,
+     "min": 18.9
+    },
+    {
+     "id": 2081037738,
+     "share": 0.537,
      "min": 20.3
     },
     {
      "id": 2519598785,
-     "share": 0.771,
-     "min": 24.2
+     "share": 0.776,
+     "min": 23.9
     },
     {
      "id": 343572757,
-     "share": 0.461,
-     "min": 29.6
+     "share": 0.469,
+     "min": 29.4
     }
    ]
   },
@@ -3101,47 +3101,47 @@
    "name": "The Doorman",
    "slug": "the-doorman",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_sm.webp",
-   "matches": 3134921,
+   "matches": 2822829,
    "items": [
     {
      "id": 3294954488,
-     "points": 0.89,
-     "matches": 4080
-    },
-    {
-     "id": 3919289022,
-     "points": 0.78,
-     "matches": 14343
-    },
-    {
-     "id": 710436191,
-     "points": 0.67,
-     "matches": 12041
-    },
-    {
-     "id": 2480592370,
-     "points": 0.67,
-     "matches": 15067
+     "points": 1.23,
+     "matches": 3809
     },
     {
      "id": 865958998,
-     "points": 0.54,
-     "matches": 5161
-    },
-    {
-     "id": 3270001687,
-     "points": 0.54,
-     "matches": 29352
+     "points": 1.2,
+     "matches": 4537
     },
     {
      "id": 1152158042,
-     "points": 0.51,
-     "matches": 4102
+     "points": 1.0,
+     "matches": 3735
     },
     {
-     "id": 1763073141,
-     "points": 0.47,
-     "matches": 14950
+     "id": 3919289022,
+     "points": 0.85,
+     "matches": 12939
+    },
+    {
+     "id": 3361811174,
+     "points": 0.72,
+     "matches": 5026
+    },
+    {
+     "id": 3190916303,
+     "points": 0.69,
+     "matches": 25432
+    },
+    {
+     "id": 4053935515,
+     "points": 0.58,
+     "matches": 14250
+    },
+    {
+     "id": 1371725689,
+     "points": 0.55,
+     "matches": 5264
     }
    ],
    "build": [
@@ -3152,38 +3152,38 @@
     },
     {
      "id": 3585132399,
-     "share": 0.421,
-     "min": 15.7
+     "share": 0.409,
+     "min": 15.9
     },
     {
      "id": 787198704,
-     "share": 0.634,
+     "share": 0.633,
      "min": 18.5
     },
     {
      "id": 1152158042,
-     "share": 0.577,
-     "min": 21.5
+     "share": 0.564,
+     "min": 21.7
     },
     {
      "id": 2121044373,
-     "share": 0.651,
+     "share": 0.63,
      "min": 22.4
     },
     {
      "id": 1193964439,
-     "share": 0.686,
+     "share": 0.669,
      "min": 23.8
     },
     {
-     "id": 3361811174,
-     "share": 0.5,
-     "min": 26.1
+     "id": 3261353684,
+     "share": 0.493,
+     "min": 26.2
     },
     {
-     "id": 3261353684,
-     "share": 0.491,
-     "min": 26.3
+     "id": 3361811174,
+     "share": 0.489,
+     "min": 26.2
     }
    ]
   },
@@ -3192,89 +3192,89 @@
    "name": "Venator",
    "slug": "venator",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_sm.webp",
-   "matches": 7760978,
+   "matches": 7426486,
    "items": [
     {
-     "id": 1770441818,
-     "points": 1.61,
-     "matches": 23917
-    },
-    {
      "id": 3791587546,
-     "points": 1.42,
-     "matches": 17331
+     "points": 1.86,
+     "matches": 17362
     },
     {
      "id": 393974127,
-     "points": 1.26,
-     "matches": 14093
+     "points": 1.39,
+     "matches": 13724
     },
     {
-     "id": 2678489038,
+     "id": 1770441818,
+     "points": 1.38,
+     "matches": 22390
+    },
+    {
+     "id": 1113837674,
      "points": 1.25,
-     "matches": 16866
-    },
-    {
-     "id": 2407033488,
-     "points": 1.12,
-     "matches": 8661
-    },
-    {
-     "id": 1055679805,
-     "points": 0.98,
-     "matches": 18472
+     "matches": 21746
     },
     {
      "id": 3403085434,
-     "points": 0.93,
-     "matches": 42411
+     "points": 1.21,
+     "matches": 38488
     },
     {
-     "id": 2463960640,
-     "points": 0.91,
-     "matches": 7403
+     "id": 1378931225,
+     "points": 1.2,
+     "matches": 11810
+    },
+    {
+     "id": 2678489038,
+     "points": 1.17,
+     "matches": 17065
+    },
+    {
+     "id": 3294954488,
+     "points": 1.16,
+     "matches": 8470
     }
    ],
    "build": [
     {
      "id": 1235347618,
-     "share": 0.892,
-     "min": 7.0
+     "share": 0.909,
+     "min": 6.9
     },
     {
      "id": 709540378,
-     "share": 0.685,
-     "min": 9.2
+     "share": 0.691,
+     "min": 9.5
     },
     {
      "id": 4104549924,
-     "share": 0.494,
-     "min": 13.2
+     "share": 0.473,
+     "min": 12.9
     },
     {
      "id": 3585132399,
-     "share": 0.624,
-     "min": 13.5
+     "share": 0.586,
+     "min": 13.6
     },
     {
      "id": 2447176615,
-     "share": 0.584,
-     "min": 14.9
+     "share": 0.601,
+     "min": 15.2
     },
     {
      "id": 3403085434,
-     "share": 0.588,
-     "min": 16.3
+     "share": 0.573,
+     "min": 16.0
     },
     {
      "id": 3791587546,
-     "share": 0.464,
-     "min": 18.4
+     "share": 0.516,
+     "min": 18.1
     },
     {
      "id": 2163598980,
-     "share": 0.63,
-     "min": 21.8
+     "share": 0.622,
+     "min": 21.5
     }
    ]
   },
@@ -3283,54 +3283,54 @@
    "name": "Victor",
    "slug": "victor",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_sm.webp",
-   "matches": 3608297,
+   "matches": 3403048,
    "items": [
     {
-     "id": 1396247347,
-     "points": 0.98,
-     "matches": 10072
-    },
-    {
-     "id": 1055679805,
-     "points": 0.95,
-     "matches": 10246
-    },
-    {
-     "id": 2221211450,
-     "points": 0.93,
-     "matches": 8014
+     "id": 3812615317,
+     "points": 0.91,
+     "matches": 16571
     },
     {
      "id": 4204808176,
-     "points": 0.85,
-     "matches": 4765
+     "points": 0.74,
+     "matches": 4511
     },
     {
-     "id": 2800629741,
-     "points": 0.78,
-     "matches": 3137
+     "id": 1797283378,
+     "points": 0.72,
+     "matches": 6310
     },
     {
-     "id": 600033864,
-     "points": 0.7,
-     "matches": 5771
+     "id": 1396247347,
+     "points": 0.72,
+     "matches": 9648
     },
     {
-     "id": 3585132399,
+     "id": 630839635,
      "points": 0.68,
-     "matches": 35340
+     "matches": 4878
     },
     {
-     "id": 3977876567,
+     "id": 2519598785,
+     "points": 0.65,
+     "matches": 47612
+    },
+    {
+     "id": 619484391,
      "points": 0.64,
-     "matches": 9152
+     "matches": 2185
+    },
+    {
+     "id": 365620721,
+     "points": 0.63,
+     "matches": 4084
     }
    ],
    "build": [
     {
      "id": 7409189,
-     "share": 0.832,
-     "min": 5.4
+     "share": 0.835,
+     "min": 5.5
     },
     {
      "id": 395944548,
@@ -3339,33 +3339,33 @@
     },
     {
      "id": 2566692615,
-     "share": 0.807,
-     "min": 12.7
+     "share": 0.805,
+     "min": 12.8
     },
     {
      "id": 2447176615,
-     "share": 0.899,
-     "min": 13.0
+     "share": 0.905,
+     "min": 13.1
     },
     {
      "id": 1797283378,
-     "share": 0.8,
-     "min": 19.8
+     "share": 0.799,
+     "min": 20.0
     },
     {
      "id": 3005970438,
-     "share": 0.778,
+     "share": 0.772,
      "min": 23.1
     },
     {
      "id": 1193964439,
-     "share": 0.587,
+     "share": 0.591,
      "min": 25.8
     },
     {
      "id": 3261353684,
-     "share": 0.515,
-     "min": 26.2
+     "share": 0.511,
+     "min": 26.1
     }
    ]
   },
@@ -3374,89 +3374,89 @@
    "name": "Vindicta",
    "slug": "vindicta",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/hornet_sm.webp",
-   "matches": 6521522,
+   "matches": 6290372,
    "items": [
     {
-     "id": 690458959,
-     "points": 0.86,
-     "matches": 23178
-    },
-    {
-     "id": 3331811235,
-     "points": 0.78,
-     "matches": 24220
-    },
-    {
      "id": 2678489038,
-     "points": 0.69,
-     "matches": 20531
+     "points": 0.83,
+     "matches": 19620
+    },
+    {
+     "id": 1219329868,
+     "points": 0.68,
+     "matches": 3776
+    },
+    {
+     "id": 1396247347,
+     "points": 0.61,
+     "matches": 18092
+    },
+    {
+     "id": 2617435668,
+     "points": 0.59,
+     "matches": 16161
     },
     {
      "id": 395867183,
-     "points": 0.68,
-     "matches": 35473
-    },
-    {
-     "id": 2519598785,
      "points": 0.58,
-     "matches": 96141
+     "matches": 32687
     },
     {
-     "id": 1282141666,
+     "id": 3331811235,
      "points": 0.49,
-     "matches": 25074
+     "matches": 23517
     },
     {
-     "id": 710436191,
-     "points": 0.48,
-     "matches": 25873
+     "id": 2221211450,
+     "points": 0.43,
+     "matches": 11126
     },
     {
-     "id": 1414319208,
-     "points": 0.48,
-     "matches": 26482
+     "id": 600033864,
+     "points": 0.42,
+     "matches": 10060
     }
    ],
    "build": [
     {
      "id": 2064029594,
-     "share": 0.621,
-     "min": 4.3
+     "share": 0.644,
+     "min": 4.5
     },
     {
      "id": 7409189,
-     "share": 0.616,
-     "min": 9.4
+     "share": 0.595,
+     "min": 9.6
     },
     {
      "id": 787198704,
-     "share": 0.919,
-     "min": 11.2
+     "share": 0.907,
+     "min": 11.3
     },
     {
      "id": 4104549924,
-     "share": 0.767,
-     "min": 14.1
+     "share": 0.749,
+     "min": 14.3
     },
     {
      "id": 1414025773,
-     "share": 0.704,
+     "share": 0.7,
      "min": 19.2
     },
     {
      "id": 2152872419,
-     "share": 0.831,
-     "min": 19.4
+     "share": 0.814,
+     "min": 19.5
     },
     {
      "id": 2356412290,
-     "share": 0.53,
+     "share": 0.512,
      "min": 23.1
     },
     {
      "id": 2739107182,
-     "share": 0.716,
-     "min": 23.2
+     "share": 0.692,
+     "min": 23.3
     }
    ]
   },
@@ -3465,88 +3465,88 @@
    "name": "Violet",
    "slug": "violet",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/artist_sm.webp",
-   "matches": 2928713,
+   "matches": 2727041,
    "items": [
     {
+     "id": 1254091416,
+     "points": 0.8,
+     "matches": 6625
+    },
+    {
      "id": 3884003354,
-     "points": 0.6,
-     "matches": 6741
+     "points": 0.78,
+     "matches": 6016
     },
     {
-     "id": 2462046703,
-     "points": 0.56,
-     "matches": 2498
+     "id": 4022609210,
+     "points": 0.65,
+     "matches": 2228
     },
     {
-     "id": 673001892,
-     "points": 0.54,
-     "matches": 3835
+     "id": 2407033488,
+     "points": 0.62,
+     "matches": 3231
+    },
+    {
+     "id": 3028234315,
+     "points": 0.62,
+     "matches": 7248
     },
     {
      "id": 3140772621,
-     "points": 0.53,
-     "matches": 5500
+     "points": 0.62,
+     "matches": 5148
     },
     {
-     "id": 1047818222,
-     "points": 0.53,
-     "matches": 25843
-    },
-    {
-     "id": 2617435668,
+     "id": 381961617,
      "points": 0.52,
-     "matches": 7558
+     "matches": 8625
     },
     {
-     "id": 1955841979,
-     "points": 0.5,
-     "matches": 12248
-    },
-    {
-     "id": 2037039379,
-     "points": 0.48,
-     "matches": 4069
+     "id": 2922054143,
+     "points": 0.47,
+     "matches": 5265
     }
    ],
    "build": [
     {
      "id": 3862866912,
-     "share": 0.616,
+     "share": 0.619,
      "min": 1.4
     },
     {
      "id": 395867183,
-     "share": 0.745,
+     "share": 0.75,
      "min": 10.9
     },
     {
      "id": 112198670,
-     "share": 0.729,
-     "min": 11.0
+     "share": 0.72,
+     "min": 11.1
     },
     {
      "id": 2603935618,
-     "share": 0.438,
-     "min": 14.8
+     "share": 0.435,
+     "min": 14.9
     },
     {
      "id": 787198704,
-     "share": 0.913,
-     "min": 17.3
+     "share": 0.915,
+     "min": 16.9
     },
     {
      "id": 2121044373,
-     "share": 0.516,
-     "min": 23.7
+     "share": 0.539,
+     "min": 23.5
     },
     {
      "id": 2519598785,
-     "share": 0.591,
-     "min": 25.9
+     "share": 0.631,
+     "min": 25.4
     },
     {
      "id": 3261353684,
-     "share": 0.386,
+     "share": 0.387,
      "min": 26.8
     }
    ]
@@ -3556,84 +3556,84 @@
    "name": "Viscous",
    "slug": "viscous",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_sm.webp",
-   "matches": 3073254,
+   "matches": 2840840,
    "items": [
     {
-     "id": 1804594021,
-     "points": 0.7,
-     "matches": 3579
+     "id": 2617435668,
+     "points": 1.06,
+     "matches": 8045
     },
     {
-     "id": 2678489038,
-     "points": 0.67,
-     "matches": 9125
+     "id": 3696726732,
+     "points": 0.99,
+     "matches": 21953
     },
     {
      "id": 1710079648,
-     "points": 0.61,
-     "matches": 7238
+     "points": 0.81,
+     "matches": 6271
     },
     {
-     "id": 800008313,
-     "points": 0.6,
-     "matches": 8870
+     "id": 630839635,
+     "points": 0.69,
+     "matches": 4100
     },
     {
-     "id": 3294954488,
-     "points": 0.56,
-     "matches": 4162
+     "id": 2678489038,
+     "points": 0.63,
+     "matches": 8190
     },
     {
-     "id": 1798666702,
-     "points": 0.54,
-     "matches": 5137
+     "id": 2221211450,
+     "points": 0.5,
+     "matches": 6712
     },
     {
-     "id": 365620721,
-     "points": 0.53,
-     "matches": 3610
+     "id": 805079544,
+     "points": 0.48,
+     "matches": 7121
     },
     {
-     "id": 26002154,
-     "points": 0.53,
-     "matches": 17463
+     "id": 1804594021,
+     "points": 0.47,
+     "matches": 3266
     }
    ],
    "build": [
     {
      "id": 395867183,
-     "share": 0.42,
-     "min": 8.6
+     "share": 0.414,
+     "min": 8.7
     },
     {
      "id": 690458959,
-     "share": 0.425,
-     "min": 9.5
+     "share": 0.416,
+     "min": 9.7
     },
     {
      "id": 1150006784,
-     "share": 0.361,
-     "min": 10.7
+     "share": 0.34,
+     "min": 10.8
     },
     {
      "id": 3270001687,
-     "share": 0.37,
-     "min": 17.5
+     "share": 0.36,
+     "min": 17.8
     },
     {
      "id": 2121044373,
-     "share": 0.741,
-     "min": 19.8
+     "share": 0.733,
+     "min": 19.9
     },
     {
      "id": 3190916303,
-     "share": 0.586,
+     "share": 0.593,
      "min": 20.4
     },
     {
      "id": 3261353684,
-     "share": 0.527,
-     "min": 24.4
+     "share": 0.521,
+     "min": 24.5
     },
     {
      "id": 1193964439,
@@ -3647,89 +3647,89 @@
    "name": "Vyper",
    "slug": "vyper",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_sm.webp",
-   "matches": 3018367,
+   "matches": 2984271,
    "items": [
     {
-     "id": 2226497419,
-     "points": 0.87,
-     "matches": 13511
-    },
-    {
-     "id": 1144549437,
-     "points": 0.85,
-     "matches": 11457
+     "id": 2533252781,
+     "points": 0.81,
+     "matches": 4439
     },
     {
      "id": 4075861416,
-     "points": 0.81,
-     "matches": 7264
-    },
-    {
-     "id": 800008313,
-     "points": 0.75,
-     "matches": 8714
-    },
-    {
-     "id": 1254091416,
-     "points": 0.69,
-     "matches": 6947
-    },
-    {
-     "id": 3028234315,
-     "points": 0.62,
-     "matches": 5891
-    },
-    {
-     "id": 1644605047,
-     "points": 0.6,
-     "matches": 18512
+     "points": 0.78,
+     "matches": 7117
     },
     {
      "id": 1427630806,
-     "points": 0.55,
-     "matches": 3682
+     "points": 0.68,
+     "matches": 3663
+    },
+    {
+     "id": 3261353684,
+     "points": 0.65,
+     "matches": 51842
+    },
+    {
+     "id": 493591231,
+     "points": 0.65,
+     "matches": 3124
+    },
+    {
+     "id": 1371725689,
+     "points": 0.63,
+     "matches": 5439
+    },
+    {
+     "id": 800008313,
+     "points": 0.6,
+     "matches": 8663
+    },
+    {
+     "id": 3028234315,
+     "points": 0.53,
+     "matches": 5729
     }
    ],
    "build": [
     {
      "id": 1235347618,
-     "share": 0.55,
-     "min": 7.1
+     "share": 0.611,
+     "min": 6.7
     },
     {
      "id": 7409189,
-     "share": 0.566,
-     "min": 9.0
+     "share": 0.595,
+     "min": 8.7
     },
     {
      "id": 2971868509,
-     "share": 0.516,
+     "share": 0.54,
      "min": 12.2
     },
     {
      "id": 811521119,
-     "share": 0.64,
-     "min": 12.4
+     "share": 0.674,
+     "min": 12.5
     },
     {
      "id": 3647584222,
-     "share": 0.811,
-     "min": 14.5
+     "share": 0.832,
+     "min": 14.6
     },
     {
      "id": 2739107182,
      "share": 0.957,
-     "min": 16.1
+     "min": 16.4
     },
     {
      "id": 334300056,
-     "share": 0.488,
-     "min": 18.6
+     "share": 0.521,
+     "min": 18.4
     },
     {
      "id": 3919289022,
-     "share": 0.756,
-     "min": 22.3
+     "share": 0.758,
+     "min": 22.2
     }
    ]
   },
@@ -3738,89 +3738,89 @@
    "name": "Warden",
    "slug": "warden",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/warden_sm.webp",
-   "matches": 5609716,
+   "matches": 5022495,
    "items": [
     {
      "id": 1378931225,
-     "points": 1.26,
-     "matches": 9067
-    },
-    {
-     "id": 3491236900,
-     "points": 0.82,
-     "matches": 25235
-    },
-    {
-     "id": 951866250,
-     "points": 0.76,
-     "matches": 22167
-    },
-    {
-     "id": 2533252781,
-     "points": 0.75,
-     "matches": 9845
-    },
-    {
-     "id": 673001892,
-     "points": 0.7,
-     "matches": 7466
-    },
-    {
-     "id": 3977876567,
-     "points": 0.65,
-     "matches": 13504
+     "points": 1.13,
+     "matches": 7994
     },
     {
      "id": 1955841979,
-     "points": 0.56,
-     "matches": 20697
+     "points": 0.94,
+     "matches": 18558
+    },
+    {
+     "id": 3028234315,
+     "points": 0.81,
+     "matches": 10693
+    },
+    {
+     "id": 3491236900,
+     "points": 0.75,
+     "matches": 23114
+    },
+    {
+     "id": 3644184391,
+     "points": 0.74,
+     "matches": 2696
+    },
+    {
+     "id": 951866250,
+     "points": 0.7,
+     "matches": 19256
+    },
+    {
+     "id": 1047818222,
+     "points": 0.67,
+     "matches": 42303
     },
     {
      "id": 1219329868,
-     "points": 0.56,
-     "matches": 3407
+     "points": 0.59,
+     "matches": 2779
     }
    ],
    "build": [
     {
-     "id": 2064029594,
-     "share": 0.795,
-     "min": 6.0
+     "id": 1235347618,
+     "share": 0.769,
+     "min": 6.7
     },
     {
-     "id": 1235347618,
-     "share": 0.671,
-     "min": 6.9
+     "id": 2064029594,
+     "share": 0.712,
+     "min": 7.0
     },
     {
      "id": 2356412290,
-     "share": 0.899,
-     "min": 9.7
+     "share": 0.884,
+     "min": 9.8
     },
     {
      "id": 4104549924,
-     "share": 0.819,
+     "share": 0.805,
      "min": 10.2
     },
     {
-     "id": 2447176615,
-     "share": 0.673,
-     "min": 15.1
-    },
-    {
      "id": 3403085434,
-     "share": 0.87,
-     "min": 15.5
+     "share": 0.864,
+     "min": 15.6
     },
     {
      "id": 3919289022,
      "share": 0.927,
-     "min": 20.2
+     "min": 20.1
     },
     {
      "id": 2163598980,
-     "share": 0.634,
-     "min": 22.4
+     "share": 0.643,
+     "min": 22.6
+    },
+    {
+     "id": 2226497419,
+     "share": 0.613,
+     "min": 26.7
     }
    ]
   },
@@ -3829,89 +3829,89 @@
    "name": "Wraith",
    "slug": "wraith",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/wraith_sm.webp",
-   "matches": 4540024,
+   "matches": 4127741,
    "items": [
     {
      "id": 3919289022,
-     "points": 1.1,
-     "matches": 17833
+     "points": 1.15,
+     "matches": 16394
     },
     {
-     "id": 710436191,
-     "points": 1.09,
-     "matches": 15777
-    },
-    {
-     "id": 1409190604,
-     "points": 1.0,
-     "matches": 3845
-    },
-    {
-     "id": 3812615317,
-     "points": 0.97,
-     "matches": 20725
-    },
-    {
-     "id": 811521119,
-     "points": 0.68,
-     "matches": 21998
+     "id": 393974127,
+     "points": 0.85,
+     "matches": 11001
     },
     {
      "id": 630839635,
-     "points": 0.64,
-     "matches": 6835
+     "points": 0.81,
+     "matches": 6317
+    },
+    {
+     "id": 710436191,
+     "points": 0.77,
+     "matches": 14546
+    },
+    {
+     "id": 2800629741,
+     "points": 0.66,
+     "matches": 3676
     },
     {
      "id": 2407033488,
-     "points": 0.63,
-     "matches": 5084
+     "points": 0.65,
+     "matches": 4459
     },
     {
-     "id": 1254091416,
-     "points": 0.61,
-     "matches": 10629
+     "id": 4053935515,
+     "points": 0.64,
+     "matches": 18876
+    },
+    {
+     "id": 811521119,
+     "points": 0.63,
+     "matches": 20569
     }
    ],
    "build": [
     {
      "id": 1235347618,
-     "share": 0.382,
-     "min": 8.0
+     "share": 0.412,
+     "min": 7.9
     },
     {
      "id": 4104549924,
-     "share": 0.852,
-     "min": 13.8
+     "share": 0.843,
+     "min": 13.9
     },
     {
      "id": 1292979587,
-     "share": 0.745,
-     "min": 16.1
+     "share": 0.767,
+     "min": 16.0
     },
     {
      "id": 3731635960,
-     "share": 0.713,
-     "min": 17.7
-    },
-    {
-     "id": 710436191,
-     "share": 0.497,
-     "min": 22.4
+     "share": 0.704,
+     "min": 17.9
     },
     {
      "id": 2480592370,
-     "share": 0.614,
+     "share": 0.609,
      "min": 22.5
     },
     {
+     "id": 710436191,
+     "share": 0.474,
+     "min": 23.2
+    },
+    {
      "id": 3919289022,
-     "share": 0.634,
-     "min": 25.2
+     "share": 0.633,
+     "min": 25.1
     },
     {
      "id": 2519598785,
-     "share": 0.393,
-     "min": 27.8
+     "share": 0.382,
+     "min": 28.1
     }
    ]
   },
@@ -3920,89 +3920,89 @@
    "name": "Yamato",
    "slug": "yamato",
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_sm.webp",
-   "matches": 4413928,
+   "matches": 4058110,
    "items": [
     {
-     "id": 339443430,
-     "points": 0.84,
-     "matches": 2741
+     "id": 3144988365,
+     "points": 0.77,
+     "matches": 11400
     },
     {
-     "id": 1427630806,
-     "points": 0.75,
-     "matches": 5667
+     "id": 3644184391,
+     "points": 0.73,
+     "matches": 2029
     },
     {
-     "id": 2463960640,
-     "points": 0.56,
-     "matches": 4271
-    },
-    {
-     "id": 1371725689,
-     "points": 0.56,
-     "matches": 8538
+     "id": 1414319208,
+     "points": 0.71,
+     "matches": 17641
     },
     {
      "id": 805079544,
-     "points": 0.55,
-     "matches": 10913
+     "points": 0.66,
+     "matches": 10156
     },
     {
-     "id": 673001892,
+     "id": 690458959,
+     "points": 0.62,
+     "matches": 13991
+    },
+    {
+     "id": 811521119,
+     "points": 0.6,
+     "matches": 22362
+    },
+    {
+     "id": 395867183,
      "points": 0.54,
-     "matches": 5466
+     "matches": 17219
     },
     {
-     "id": 395944548,
+     "id": 3812615317,
      "points": 0.54,
-     "matches": 26101
-    },
-    {
-     "id": 3144988365,
-     "points": 0.48,
-     "matches": 11656
+     "matches": 19597
     }
    ],
    "build": [
     {
      "id": 98582110,
-     "share": 0.484,
-     "min": 6.2
+     "share": 0.434,
+     "min": 6.4
     },
     {
      "id": 395867183,
      "share": 0.733,
-     "min": 12.0
+     "min": 11.1
     },
     {
      "id": 3190916303,
-     "share": 0.931,
-     "min": 12.5
+     "share": 0.923,
+     "min": 12.7
     },
     {
      "id": 2603935618,
-     "share": 0.799,
-     "min": 13.6
+     "share": 0.793,
+     "min": 13.7
     },
     {
      "id": 876563814,
-     "share": 0.618,
-     "min": 14.3
+     "share": 0.602,
+     "min": 14.5
     },
     {
      "id": 395944548,
-     "share": 0.44,
-     "min": 18.9
+     "share": 0.477,
+     "min": 18.7
     },
     {
      "id": 2519598785,
-     "share": 0.615,
-     "min": 24.3
+     "share": 0.59,
+     "min": 24.6
     },
     {
      "id": 2121044373,
-     "share": 0.509,
-     "min": 25.4
+     "share": 0.491,
+     "min": 25.5
     }
    ]
   }
@@ -4099,6 +4099,13 @@
    "cost": 3200,
    "slot": "spirit"
   },
+  "465043967": {
+   "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_strike.webp",
+   "en": "Spirit Strike",
+   "pl": "Duchowe Uderzenie",
+   "cost": 800,
+   "slot": "spirit"
+  },
   "493591231": {
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/lightning_scroll.webp",
    "en": "Lightning Scroll",
@@ -4133,6 +4140,13 @@
    "pl": "Odłamek Echa",
    "cost": 6400,
    "slot": "spirit"
+  },
+  "668299740": {
+   "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
+   "en": "Rapid Rounds",
+   "pl": "Błyskawiczne Kule",
+   "cost": 800,
+   "slot": "weapon"
   },
   "673001892": {
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/armor_piercing_rounds.webp",
@@ -4265,13 +4279,6 @@
    "en": "Debuff Reducer",
    "pl": "Reduktor Osłabień",
    "cost": 1600,
-   "slot": "vitality"
-  },
-  "1055679805": {
-   "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/vampiric_burst.webp",
-   "en": "Vampiric Burst",
-   "pl": "Wampiryczny Wybuch",
-   "cost": 6400,
    "slot": "vitality"
   },
   "1102081447": {
@@ -4519,6 +4526,13 @@
    "cost": 1600,
    "slot": "spirit"
   },
+  "2010028405": {
+   "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headshot_booster.webp",
+   "en": "Headshot Booster",
+   "pl": "Wzmacniacz Strzałów w Głowę",
+   "cost": 800,
+   "slot": "weapon"
+  },
   "2037039379": {
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/inhibitor.webp",
    "en": "Inhibitor",
@@ -4743,13 +4757,6 @@
    "cost": 6400,
    "slot": "vitality"
   },
-  "2829638276": {
-   "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-   "en": "Extra Regen",
-   "pl": "Dodatkowa Regeneracja",
-   "cost": 800,
-   "slot": "vitality"
-  },
   "2922054143": {
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rusted_barrel.webp",
    "en": "Rusted Barrel",
@@ -4805,6 +4812,13 @@
    "pl": "Kolekcjoner Trofeów",
    "cost": 1600,
    "slot": "vitality"
+  },
+  "3077079169": {
+   "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
+   "en": "High-Velocity Rounds",
+   "pl": "Szybkie Kule",
+   "cost": 800,
+   "slot": "weapon"
   },
   "3140772621": {
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_resilience.webp",
@@ -4904,6 +4918,20 @@
    "cost": 3200,
    "slot": "vitality"
   },
+  "3633614685": {
+   "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_health.webp",
+   "en": "Extra Health",
+   "pl": "Dodatkowe Zdrowie",
+   "cost": 800,
+   "slot": "vitality"
+  },
+  "3644184391": {
+   "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/six_geese_a_laying.webp",
+   "en": "upgrade_six_geese_a_laying_hatched",
+   "pl": "upgrade_six_geese_a_laying_hatched",
+   "cost": 1600,
+   "slot": "spirit"
+  },
   "3647584222": {
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/split_shot.webp",
    "en": "Split Shot",
@@ -4980,6 +5008,13 @@
    "pl": "Kinetyczny Zryw",
    "cost": 1600,
    "slot": "weapon"
+  },
+  "4022609210": {
+   "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/white_elephant.webp",
+   "en": "upgrade_white_elephant_gift",
+   "pl": "upgrade_white_elephant_gift",
+   "cost": 800,
+   "slot": "spirit"
   },
   "4053935515": {
    "img": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headhunter.webp",
