@@ -1,5 +1,31 @@
 [
  {
+  "version": "1.4.2",
+  "date": "2026-12-28",
+  "pl": [
+   "Doradca nie poleca świątecznych przedmiotów Brokera: w danych gry wyglądają jak zwykłe przedmioty ze sklepu, ale nie da się ich kupić.",
+   "Prezenty Brokera w Tab nie są brane za podobne przedmioty ze sklepu i nie psują odczytu przedmiotów wrogów."
+  ],
+  "en": [
+   "The advisor no longer suggests the Broker's Christmas items: the game data lists them as ordinary shop items, but they cannot be bought.",
+   "Broker gifts in Tab are no longer taken for look-alike shop items and do not spoil the reading of enemy items."
+  ]
+ },
+ {
+  "version": "1.4.1",
+  "date": "2026-12-08",
+  "pl": [
+   "Timery obozów po patchu z 29.11: średni obóz wraca po 4:40, trudny po 5:20.",
+   "Mid Boss wraca po 7 minutach po pierwszym zabiciu, po 6 po drugim i po 5 po kolejnych.",
+   "Doradca reaguje na zmiany z patchy: zagrożenie bohatera zależy od wartości jego umiejętności, a przedmioty oczyszczające (Dispel Magic, Indomitable, Unstoppable…) od ich czasu odnowienia."
+  ],
+  "en": [
+   "Camp timers after the 29.11 patch: medium camps respawn after 4:40, hard ones after 5:20.",
+   "The Mid Boss returns 7 minutes after the first kill, 6 after the second and 5 after later ones.",
+   "The advisor follows patch changes: a hero's threat follows its ability values, and purge items (Dispel Magic, Indomitable, Unstoppable…) their cooldown."
+  ]
+ },
+ {
   "version": "1.4.0",
   "date": "2026-11-14",
   "pl": [
